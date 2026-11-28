@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bach-dang-1288",
+    "question": "Trong trận Bạch Đằng năm 1288, quân Trần đã lợi dụng điều gì để đánh đoàn thuyền Nguyên?",
+    "options": [
+      "Một trận bão lớn ngoài biển",
+      "Nước triều lên xuống và bãi cọc gỗ đóng dưới lòng sông",
+      "Sương mù dày đặc suốt nhiều ngày",
+      "Đoàn voi chiến phục sẵn hai bên bờ"
+    ],
+    "answerIndex": 1,
+    "explain": "Trần Hưng Đạo cho đóng cọc ở cửa sông, nhử thuyền địch vào khi triều lên rồi phản công lúc triều rút, khiến thuyền vướng cọc.",
+    "eventId": "vn-1288-bach-dang"
+  },
+  {
+    "id": "java-1293",
+    "question": "Năm 1293, khi Đại Việt vừa thắng quân Nguyên được năm năm, vương quốc nào ra đời ở Java sau khi đuổi được một đạo quân Nguyên khác?",
+    "options": [
+      "Ayutthaya",
+      "Pagan",
+      "Majapahit",
+      "Sukhothai"
+    ],
+    "answerIndex": 2,
+    "explain": "Raden Wijaya mượn sức quân Nguyên hạ đối thủ, rồi quay lại tập kích họ và lập nước Majapahit.",
+    "eventId": "sea-1293-nguyen-danh-java-majapahit"
+  },
+  {
+    "id": "magna-carta-1215",
+    "question": "Mười năm trước khi nhà Trần thành lập, ở nước Anh có văn bản nào buộc nhà vua phải tuân theo luật?",
+    "options": [
+      "Magna Carta",
+      "Thần khúc",
+      "Bộ luật Hồng Đức",
+      "Hiệp ước Verdun"
+    ],
+    "answerIndex": 0,
+    "explain": "Năm 1215, các quý tộc nổi dậy buộc vua John đóng dấu vào Magna Carta, tức Đại Hiến chương.",
+    "eventId": "eu-1215-magna-carta"
+  }
+]

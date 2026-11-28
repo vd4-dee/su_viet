@@ -1,0 +1,10 @@
+[
+  {"id": "p-innocent-iii", "lane": "eu", "name": "Giáo hoàng Innocent III", "born": 1161, "died": 1216, "role": "Giáo hoàng (1198–1216)", "oneLiner": "Vị giáo hoàng quyền lực bậc nhất thời trung cổ, người kêu gọi Thập tự chinh lần thứ tư và từng tuyên bố huỷ bỏ Magna Carta."},
+  {"id": "p-john-anh", "lane": "eu", "name": "Vua John của Anh", "born": 1166, "died": 1216, "role": "Vua nước Anh (1199–1216)", "oneLiner": "Ông vua mất gần hết đất ở Pháp, bị quý tộc nổi dậy ép chấp thuận Magna Carta năm 1215."},
+  {"id": "p-thomas-aquinas", "lane": "eu", "name": "Thomas Aquinas", "born": 1225, "died": 1274, "role": "Tu sĩ dòng Đa Minh, nhà thần học và triết học", "oneLiner": "Tác giả Tổng luận Thần học, người dùng triết học Aristotle để chứng minh lý trí và đức tin có thể đi cùng nhau."},
+  {"id": "p-marco-polo", "lane": "eu", "name": "Marco Polo", "born": 1254, "died": 1324, "role": "Thương nhân và nhà du hành Venice", "oneLiner": "Người Venice sống nhiều năm ở đế quốc của Hốt Tất Liệt và để lại cuốn du ký nổi tiếng nhất thời trung cổ."},
+  {"id": "p-dante", "lane": "eu", "name": "Dante Alighieri", "born": 1265, "died": 1321, "role": "Nhà thơ Florence", "oneLiner": "Viết Thần khúc trong cảnh lưu vong, đặt nền móng cho tiếng Ý văn học."},
+  {"id": "p-giotto", "lane": "eu", "name": "Giotto di Bondone", "born": 1267, "died": 1337, "role": "Hoạ sĩ và kiến trúc sư Ý", "oneLiner": "Hoạ sĩ đưa chiều sâu và cảm xúc con người vào tranh tường, được coi là người mở đường cho hội hoạ Phục hưng."},
+  {"id": "p-petrarch", "lane": "eu", "name": "Petrarch (Francesco Petrarca)", "born": 1304, "died": 1374, "role": "Nhà thơ, học giả Ý", "oneLiner": "Người săn tìm sách cổ La Mã và viết thơ tình tặng nàng Laura, thường được gọi là cha đẻ của chủ nghĩa nhân văn."},
+  {"id": "p-edward-iii", "lane": "eu", "name": "Edward III", "born": 1312, "died": 1377, "role": "Vua nước Anh (1327–1377)", "oneLiner": "Vị vua đòi ngai vàng nước Pháp, mở đầu Chiến tranh Trăm năm và thắng lớn ở Crécy."}
+]

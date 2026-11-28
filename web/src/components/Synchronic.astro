@@ -1,0 +1,25 @@
+---
+import EventChip from './EventChip.astro';
+import { loadPeriod } from '../lib/data';
+import { fmtYears } from '../lib/lanes';
+const data = loadPeriod();
+---
+<section class="section" id="cung-luc-do" aria-labelledby="sync-title">
+  <div class="wrap">
+    <h2 id="sync-title">Cùng lúc đó</h2>
+    <p class="section-lead">Những quãng thời gian mà chuyện ở Đại Việt chỉ hiểu trọn khi nhìn sang các vùng khác.</p>
+    {data.synchronic.length === 0 && <p class="empty">Biên tập viên chưa chọn thời điểm song song nào.</p>}
+    <div class="sync-grid">
+      {data.synchronic.map((s) => (
+        <article class="sync" id={`sync-${s.id}`}>
+          <p class="sync-years yr">{fmtYears(s.yearStart, s.yearEnd)}</p>
+          <h3>{s.headline}</h3>
+          <p>{s.insight}</p>
+          <ul class="chip-list">
+            {s.eventIds.map((id) => <li><EventChip event={data.eventsById.get(id)!} /></li>)}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

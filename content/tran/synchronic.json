@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sync-ban-do-quyen-luc-moi",
+    "yearStart": 1215,
+    "yearEnd": 1238,
+    "headline": "Thập niên 1220–1230: ngai vàng đổi chủ, luật chơi đổi theo",
+    "insight": "Nhà Trần thay nhà Lý trong cung đình, không qua chiến trận. Cùng quãng ấy, người Thái đuổi quan Khmer để lập Sukhothai, quý tộc Anh ép vua John chấp thuận Magna Carta, Mông Cổ diệt nước Kim, còn Mayapán vươn lên thay Chichén Itzá. Đặt cạnh nhau mới thấy: đầu thế kỷ XIII, trật tự cũ lung lay ở rất nhiều nơi, mỗi nơi một kiểu.",
+    "eventIds": [
+      "vn-1225-nha-tran-thanh-lap",
+      "sea-1238-sukhothai-ra-doi",
+      "eu-1215-magna-carta",
+      "cn-1234-mong-co-diet-kim",
+      "am-1220-mayapan"
+    ]
+  },
+  {
+    "id": "sync-nam-1248-cong-trinh-lon",
+    "yearStart": 1220,
+    "yearEnd": 1248,
+    "headline": "Năm 1248: nơi đắp đê, nơi dựng nhà thờ kính màu",
+    "insight": "Cùng năm 1248, Đại Việt đắp đê quai vạc từ đầu nguồn ra biển, Paris khánh thành Sainte-Chapelle và Cologne khởi công nhà thờ lớn. Bên kia đại dương, Mayapán của thế kỷ XIII nằm trong vòng tường đá dài khoảng chín kilômét. Mỗi xã hội dồn sức người vào một kiểu công trình: nơi đắp đê giữ mùa màng, nơi dựng nhà thờ, nơi xây tường quanh thành.",
+    "eventIds": [
+      "vn-1248-dap-de-quai-vac",
+      "eu-1220-kien-truc-gothic",
+      "am-1220-mayapan"
+    ]
+  },
+  {
+    "id": "sync-vo-ngua-hai-dau-luc-dia",
+    "yearStart": 1241,
+    "yearEnd": 1259,
+    "headline": "Một đế quốc, hai đầu lục địa: từ Hungary tới Thăng Long",
+    "insight": "Năm 1241 quân Mông Cổ đánh tan quân Ba Lan và Hungary. Mười sáu năm sau, cũng đế quốc ấy từ Đại Lý mới chiếm men sông Hồng xuống Thăng Long. Châu Âu và Đại Việt chưa hề biết nhau nhưng cùng đối mặt một đối thủ. Rồi chuyện nội bộ Mông Cổ lại xoay chuyển tình thế: Mông Kha mất năm 1259, anh em tranh ngôi, Đại Việt có một quãng nghỉ.",
+    "eventIds": [
+      "eu-1241-mong-co-dong-au",
+      "cn-1253-mong-co-diet-dai-ly",
+      "vn-1258-khang-chien-lan-nhat",
+      "cn-1259-mong-kha-mat"
+    ]
+  },
+  {
+    "id": "sync-1271-ai-ke-chuyen-the-gioi",
+    "yearStart": 1265,
+    "yearEnd": 1275,
+    "headline": "Quanh năm 1271: ai đang viết lại thế giới?",
+    "insight": "Năm 1271 Hốt Tất Liệt đặt quốc hiệu Đại Nguyên, cũng năm ấy Marco Polo rời Venice. Đầu năm 1272, Lê Văn Hưu dâng Đại Việt sử ký, khẳng định một dòng lịch sử riêng giữa lúc sức ép nhà Nguyên tăng dần. Cùng những năm ấy, Thomas Aquinas viết Tổng luận Thần học. Chinh phục bằng gươm, nhưng giữ được mình thì cần cả sách vở.",
+    "eventIds": [
+      "cn-1271-lap-nha-nguyen",
+      "eu-1271-marco-polo",
+      "vn-1272-dai-viet-su-ky",
+      "eu-1265-dai-hoc-thomas-aquinas"
+    ]
+  },
+  {
+    "id": "sync-tieng-me-de-len-ngoi",
+    "yearStart": 1282,
+    "yearEnd": 1321,
+    "headline": "Tiếng mẹ đẻ bước vào trang sách",
+    "insight": "Năm 1282, sử chép Hàn Thuyên giỏi thơ phú quốc ngữ. Bia Ramkhamhaeng kể vua Sukhothai đặt ra chữ Thái năm 1283. Trần Nhân Tông viết phú bằng chữ Nôm, còn Dante chọn tiếng Toscana thay tiếng La-tinh cho Thần khúc. Trong vài chục năm, nhiều nơi cùng thôi coi thứ chữ của giới học giả là lựa chọn duy nhất.",
+    "eventIds": [
+      "vn-1282-han-thuyen-chu-nom",
+      "sea-1279-ramkhamhaeng-sukhothai",
+      "vn-1299-thien-phai-truc-lam",
+      "eu-1308-dante-than-khuc"
+    ]
+  },
+  {
+    "id": "sync-de-quoc-cham-gioi-han",
+    "yearStart": 1281,
+    "yearEnd": 1293,
+    "headline": "1281–1293: đế quốc Mông Cổ chạm giới hạn",
+    "insight": "Trong hơn mười năm, nhà Nguyên mất hạm đội ở Nhật Bản, sa lầy ở Champa, thua Đại Việt năm 1285 và 1288, rồi rút khỏi Java. Chỉ Pagan tan rã. Cùng lúc, ở Đất Thánh, quân Mamluk từng chặn Mông Cổ hạ nốt thành Acre. Nhìn chung một khung, chiến thắng Bạch Đằng không đứng riêng lẻ: nó nằm trong chuỗi thất bại ở xa của một đế quốc quá rộng.",
+    "eventIds": [
+      "cn-1274-vien-chinh-nhat-ban",
+      "sea-1282-nguyen-danh-champa",
+      "vn-1285-khang-chien-lan-hai",
+      "sea-1287-pagan-sup-do",
+      "vn-1288-bach-dang",
+      "sea-1293-nguyen-danh-java-majapahit",
+      "eu-1291-mat-acre"
+    ]
+  },
+  {
+    "id": "sync-quanh-1300-duc-tin-doi-huong",
+    "yearStart": 1296,
+    "yearEnd": 1309,
+    "headline": "Quanh năm 1300: đức tin đổi hướng",
+    "insight": "Trần Nhân Tông bỏ cung điện lên Yên Tử, đề cao việc tu ngay giữa đời. Ở Angkor, Theravada với nhà sư sống giản dị thay dần các đền thờ vua thần tốn kém. Tại Padua, Giotto vẽ các nhân vật trong kinh thánh biết khóc như người thật, trong khi giáo hoàng dời về Avignon và uy tín tinh thần giảm sút. Quanh năm 1300, đức tin ở nhiều nơi cùng đổi dạng.",
+    "eventIds": [
+      "vn-1299-thien-phai-truc-lam",
+      "sea-1309-angkor-theravada",
+      "sea-1296-chu-dat-quan-angkor",
+      "eu-1305-giotto-scrovegni",
+      "eu-1309-giao-hoang-avignon"
+    ]
+  },
+  {
+    "id": "sync-giua-the-ky-14-chao-dao",
+    "yearStart": 1338,
+    "yearEnd": 1353,
+    "headline": "Giữa thế kỷ XIV: cả thế giới cùng chao đảo",
+    "insight": "Dịch hạch đi từ Trung Á tới châu Âu thành Cái Chết Đen. Đại Việt đói to, Ngô Bệ nổi dậy. Hoàng Hà vỡ đê rồi quân Khăn Đỏ bùng lên. Ở Greenland, khu định cư phía Tây của người Norse bị bỏ hoang, Cahokia cũng vắng bóng người. Nhưng khủng hoảng không chỉ phá: đúng năm 1351, Ayutthaya được dựng lên.",
+    "eventIds": [
+      "cn-1338-dich-hach-lan-rong",
+      "vn-1344-doi-kem-va-noi-day",
+      "eu-1347-cai-chet-den",
+      "cn-1351-khoi-nghia-khan-do",
+      "sea-1351-ayutthaya-thanh-lap",
+      "am-1350-norse-greenland",
+      "am-1200-cahokia-suy-tan"
+    ]
+  },
+  {
+    "id": "sync-ai-xung-dang-ngoi-ngai",
+    "yearStart": 1368,
+    "yearEnd": 1378,
+    "headline": "1368–1378: ai xứng đáng ngồi ngai?",
+    "insight": "Một nông dân mồ côi lập nhà Minh. Ở Đại Việt, Dương Nhật Lễ suýt đổi họ ngai vàng, rồi Chế Bồng Nga đốt phá Thăng Long. Châu Âu có hai giáo hoàng cùng lúc. Người Mexica thì mời Acamapichtli vì cần một ông vua dòng dõi danh giá. Mười năm ấy, khắp nơi cùng vật lộn với một câu hỏi: quyền lực chính đáng đến từ đâu?",
+    "eventIds": [
+      "cn-1368-chu-nguyen-chuong-lap-nha-minh",
+      "vn-1369-duong-nhat-le",
+      "vn-1371-champa-danh-thang-long",
+      "sea-1371-che-bong-nga-danh-thang-long",
+      "eu-1378-dai-ly-giao",
+      "am-1376-acamapichtli"
+    ]
+  },
+  {
+    "id": "sync-nam-1400-ha-man",
+    "yearStart": 1390,
+    "yearEnd": 1400,
+    "headline": "Năm 1400: một thời khép lại, thời khác đang mở",
+    "insight": "Hồ Quý Ly truất vua Trần, lập nước Đại Ngu. Cùng quãng đó, Malacca ra đời bên eo biển và sớm tìm sự che chở của nhà Minh, triều đại rồi sẽ đem quân sang Đại Việt. Châu Âu vẫn kẹt trong Chiến tranh Trăm năm. Còn Cusco của người Inca mới là một thế lực nhỏ. Những nhân vật chính của thế kỷ XV đã có mặt đông đủ.",
+    "eventIds": [
+      "vn-1400-nha-ho-thay-nha-tran",
+      "sea-1400-malacca-ra-doi",
+      "cn-1368-chu-nguyen-chuong-lap-nha-minh",
+      "eu-1337-chien-tranh-tram-nam",
+      "am-1200-vuong-quoc-cusco"
+    ]
+  }
+]

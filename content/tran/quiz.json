@@ -1,0 +1,132 @@
+[
+  {
+    "id": "q1",
+    "question": "Trong trận Bạch Đằng năm 1288, Trần Hưng Đạo đã lợi dụng điều gì để tiêu diệt hạm đội quân Nguyên?",
+    "options": [
+      "Một trận bão lớn bất ngờ ập đến",
+      "Trận địa cọc ngầm và thuỷ triều lên xuống",
+      "Máy bắn đá đối trọng đặt hai bên bờ",
+      "Voi chiến chặn ở cửa sông"
+    ],
+    "answerIndex": 1,
+    "explain": "Quân Trần đóng cọc gỗ xuống lòng sông, nhử địch vào lúc nước lên; khi triều rút, thuyền Nguyên mắc cạn, vướng cọc và bị đánh từ nhiều phía.",
+    "eventId": "vn-1288-bach-dang"
+  },
+  {
+    "id": "q2",
+    "question": "Khi được Lý Chiêu Hoàng nhường ngôi, mở đầu nhà Trần, Trần Cảnh bao nhiêu tuổi?",
+    "options": [
+      "18 tuổi",
+      "40 tuổi",
+      "8 tuổi",
+      "3 tuổi"
+    ],
+    "answerIndex": 2,
+    "explain": "Trần Cảnh lên ngôi khi mới 8 tuổi; quyền điều hành thực tế nằm trong tay Thái sư Trần Thủ Độ.",
+    "eventId": "vn-1225-nha-tran-thanh-lap"
+  },
+  {
+    "id": "q3",
+    "question": "Trước khi tiến xuống Đại Việt lần thứ nhất, quân Mông Cổ đã chiếm vương quốc nào ở Vân Nam?",
+    "options": [
+      "Đại Lý",
+      "Tây Hạ",
+      "Nước Kim",
+      "Pagan"
+    ],
+    "answerIndex": 0,
+    "explain": "Năm 1253–1254 Hốt Tất Liệt chinh phục Đại Lý. Từ Vân Nam, tướng Ngột Lương Hợp Thai men theo sông Hồng tiến xuống Đại Việt.",
+    "eventId": "cn-1253-mong-co-diet-dai-ly"
+  },
+  {
+    "id": "q4",
+    "question": "Ai đã mượn tay quân Nguyên diệt kẻ thù, rồi quay sang đánh đuổi chính họ và lập ra Majapahit?",
+    "options": [
+      "Gajah Mada",
+      "Kertanagara",
+      "Jayakatwang",
+      "Raden Wijaya"
+    ],
+    "answerIndex": 3,
+    "explain": "Raden Wijaya xin thần phục, dẫn đường cho quân Nguyên đánh tan Jayakatwang, sau đó bất ngờ tấn công đội quân viễn chinh và lên ngôi cuối năm 1293.",
+    "eventId": "sea-1293-nguyen-danh-java-majapahit"
+  },
+  {
+    "id": "q5",
+    "question": "Năm 1215, vị vua nào của nước Anh bị quý tộc ép đóng ấn vào Magna Carta?",
+    "options": [
+      "Edward III",
+      "Vua John",
+      "Louis IX",
+      "Philippe IV"
+    ],
+    "answerIndex": 1,
+    "explain": "Vua John thua trận ở Pháp và tăng thuế liên tục; tại Runnymede, ông buộc phải chấp thuận Đại Hiến chương, thừa nhận quyền lực nhà vua có giới hạn.",
+    "eventId": "eu-1215-magna-carta"
+  },
+  {
+    "id": "q6",
+    "question": "Cuốn sách nào là bản tường thuật tận mắt duy nhất còn lại về kinh đô Angkor?",
+    "options": [
+      "Nagarakretagama",
+      "An Nam chí lược",
+      "Chân Lạp phong thổ ký",
+      "Đại Việt sử ký"
+    ],
+    "answerIndex": 2,
+    "explain": "Chu Đạt Quan theo sứ đoàn nhà Nguyên tới Angkor năm 1296, ở gần một năm và viết Chân Lạp phong thổ ký.",
+    "eventId": "sea-1296-chu-dat-quan-angkor"
+  },
+  {
+    "id": "q7",
+    "question": "Tiền giấy đầu tiên của Đại Việt, do Hồ Quý Ly cho phát hành năm 1396, có tên là gì?",
+    "options": [
+      "Thông bảo hội sao",
+      "Trung Thống sao",
+      "Chí Nguyên sao",
+      "Quốc triều thông chế"
+    ],
+    "answerIndex": 0,
+    "explain": "Năm 1396 Hồ Quý Ly phát hành Thông bảo hội sao và buộc dân đem tiền đồng đổi cho nhà nước. Trung Thống sao và Chí Nguyên sao là tiền giấy nhà Nguyên.",
+    "eventId": "vn-1396-cai-cach-ho-quy-ly"
+  },
+  {
+    "id": "q8",
+    "question": "Theo truyền thuyết, người Mexica lập Tenochtitlan ở nơi họ nhìn thấy dấu hiệu nào?",
+    "options": [
+      "Một cây gậy vàng cắm ngập xuống đất",
+      "Một con rắn lông vũ trên kim tự tháp",
+      "Một con cá voi dạt vào bờ hồ",
+      "Một con đại bàng đậu trên cây xương rồng"
+    ],
+    "answerIndex": 3,
+    "explain": "Truyền thuyết kể thần Huitzilopochtli bảo họ định cư ở nơi thấy đại bàng đậu trên cây xương rồng; hình ảnh này nay nằm trên quốc kỳ Mexico.",
+    "eventId": "am-1325-tenochtitlan"
+  },
+  {
+    "id": "q9",
+    "question": "Mùa thu năm 1347, những con tàu mang dịch hạch từ Biển Đen cập cảng nào, mở đầu Cái Chết Đen ở châu Âu?",
+    "options": [
+      "Venice",
+      "Acre",
+      "Messina",
+      "Avignon"
+    ],
+    "answerIndex": 2,
+    "explain": "Tàu từ Biển Đen cập cảng Messina ở Sicilia mùa thu năm 1347; từ đó dịch lan theo các tuyến buôn bán khắp châu Âu.",
+    "eventId": "eu-1347-cai-chet-den"
+  },
+  {
+    "id": "q10",
+    "question": "Người Nhật gọi trận bão nhấn chìm phần lớn hạm đội nhà Nguyên năm 1281 là gì?",
+    "options": [
+      "Samurai",
+      "Kamikaze",
+      "Hakata",
+      "Kyushu"
+    ],
+    "answerIndex": 1,
+    "explain": "Kamikaze nghĩa là ngọn gió thần. Chỉ vài năm sau, thuỷ quân Nguyên lại thất bại ở Đại Việt, lần này vì con người chứ không vì bão.",
+    "eventId": "cn-1274-vien-chinh-nhat-ban"
+  }
+]

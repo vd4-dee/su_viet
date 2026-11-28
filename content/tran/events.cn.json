@@ -1,0 +1,519 @@
+[
+  {
+    "id": "cn-1206-thanh-cat-tu-han",
+    "lane": "cn",
+    "yearStart": 1206,
+    "yearEnd": 1206,
+    "title": "Thiết Mộc Chân thành Thành Cát Tư Hãn",
+    "summary": "Bên sông Onon, đại hội các bộ lạc tôn Thiết Mộc Chân làm Thành Cát Tư Hãn. Thảo nguyên Mông Cổ lần đầu thống nhất dưới một người.",
+    "detail": "Sau khoảng hai mươi năm chinh chiến, Thiết Mộc Chân lần lượt khuất phục các bộ Tatar, Kereit, Naiman, Merkit. Năm 1206, đại hội quý tộc (kurultai) họp ở đầu nguồn sông Onon tôn ông làm Thành Cát Tư Hãn. Ông xoá cách chia quân theo bộ tộc, tổ chức lại thành các đơn vị mười, trăm, nghìn, vạn người, chọn tướng theo tài năng và lòng trung thành thay vì dòng dõi. Ông cũng cho dùng chữ Duy Ngô Nhĩ để ghi tiếng Mông Cổ và đặt ra hệ thống luật lệ chung. Từ thảo nguyên, đội kỵ binh cơ động này tràn sang Tây Hạ, nước Kim và Trung Á. Chỉ nửa thế kỷ sau, con cháu ông đã đưa quân tới tận biên giới Đại Việt.",
+    "significance": 3,
+    "tags": [
+      "chính trị",
+      "chiến tranh"
+    ],
+    "people": [
+      "p-thanh-cat-tu-han"
+    ],
+    "links": [
+      "eu-1241-mong-co-dong-au"
+    ],
+    "sources": [
+      {
+        "title": "Mông Cổ bí sử (Nguyên triều bí sử)",
+        "note": "Nguồn Mông Cổ thế kỷ XIII kể về cuộc đời Thiết Mộc Chân và đại hội năm 1206."
+      },
+      {
+        "title": "The Cambridge History of China, tập 6: Alien Regimes and Border States, 907–1368",
+        "note": "Chương về sự trỗi dậy của người Mông Cổ."
+      }
+    ],
+    "disputed": "Năm sinh của Thành Cát Tư Hãn không chắc chắn (1155, 1162 hoặc 1167 tuỳ nguồn); nội dung cụ thể của bộ luật Yassa cũng chỉ được biết gián tiếp qua các nguồn muộn hơn.",
+    "imageIdea": "Lá cờ chín đuôi trắng dựng giữa thảo nguyên, các thủ lĩnh bộ lạc đứng vòng quanh một vị hãn mới."
+  },
+  {
+    "id": "cn-1234-mong-co-diet-kim",
+    "lane": "cn",
+    "yearStart": 1234,
+    "yearEnd": 1234,
+    "title": "Mông Cổ diệt Kim, Nam Tống thành mục tiêu kế tiếp",
+    "summary": "Thành Thái Châu thất thủ, vua Kim tự vẫn. Nam Tống góp quân diệt Kim, để rồi từ đây phải đối mặt trực tiếp với Mông Cổ.",
+    "detail": "Thành Cát Tư Hãn đánh nước Kim của người Nữ Chân từ năm 1211 và mất năm 1227, ngay khi Tây Hạ sắp bị diệt. Con ông là Oa Khoát Đài lên ngôi Đại Hãn năm 1229 và dồn sức kết thúc cuộc chiến. Kinh đô Khai Phong mất năm 1233, Kim Ai Tông chạy về Thái Châu. Nam Tống nhận lời liên minh với Mông Cổ, đưa quân và lương thực tới cùng vây thành. Đầu năm 1234 Thái Châu vỡ, Ai Tông tự vẫn, nhà Kim chấm dứt sau hơn một trăm năm. Ngay sau đó quân Tống tiến lên định lấy lại Khai Phong và Lạc Dương nhưng thất bại. Chiến tranh Mông – Tống bùng nổ từ năm 1235 và kéo dài hơn bốn mươi năm.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "ngoại giao"
+    ],
+    "people": [
+      "p-oa-khoat-dai",
+      "p-thanh-cat-tu-han"
+    ],
+    "links": [
+      "eu-1241-mong-co-dong-au"
+    ],
+    "sources": [
+      {
+        "title": "Kim sử",
+        "note": "Chính sử nhà Kim, phần bản kỷ Ai Tông."
+      },
+      {
+        "title": "The Cambridge History of China, tập 6: Alien Regimes and Border States, 907–1368",
+        "note": "Chương về nhà Kim và cuộc chinh phục của Mông Cổ."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Thành Thái Châu bốc khói, hai đạo quân Mông Cổ và Tống cùng áp sát từ hai phía."
+  },
+  {
+    "id": "cn-1253-mong-co-diet-dai-ly",
+    "lane": "cn",
+    "yearStart": 1253,
+    "yearEnd": 1254,
+    "title": "Đại Lý thất thủ: Mông Cổ áp sát Đại Việt",
+    "summary": "Quân Mông Cổ vượt sông Kim Sa, chiếm vương quốc Đại Lý ở Vân Nam. Cánh cửa phía tây bắc của Đại Việt từ nay nằm trong tay Mông Cổ.",
+    "detail": "Đại Hãn Mông Kha muốn đánh Nam Tống từ nhiều hướng nên sai em là Hốt Tất Liệt đi vòng xuống phía tây nam. Năm 1253, quân Mông Cổ vượt núi cao, dùng bè và túi da qua sông Kim Sa rồi chiếm kinh đô Đại Lý. Vua Đoàn Hưng Trí bị bắt năm 1254 nhưng được giữ lại để cai quản dân địa phương. Hốt Tất Liệt trở về bắc, giao việc bình định cho tướng Ngột Lương Hợp Thai. Với Đại Việt, đây là bước ngoặt: lần đầu tiên có một đạo quân Mông Cổ đóng ngay sát biên giới. Cuối năm 1257, chính Ngột Lương Hợp Thai từ Vân Nam men theo sông Hồng tiến xuống, mở đầu cuộc xâm lược Đại Việt lần thứ nhất.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "chính trị"
+    ],
+    "people": [
+      "p-hot-tat-liet",
+      "p-ngot-luong-hop-thai",
+      "p-mong-kha"
+    ],
+    "links": [
+      "vn-1258-khang-chien-lan-nhat"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Bản kỷ Thế Tổ và truyện Ngột Lương Hợp Thai."
+      },
+      {
+        "title": "Morris Rossabi, Khubilai Khan: His Life and Times",
+        "note": "Chương về chiến dịch Đại Lý."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Kỵ binh Mông Cổ dắt ngựa qua sông giữa hẻm núi Vân Nam trên những chiếc bè da."
+  },
+  {
+    "id": "cn-1259-mong-kha-mat",
+    "lane": "cn",
+    "yearStart": 1259,
+    "yearEnd": 1264,
+    "title": "Mông Kha mất ở Điếu Ngư, đế quốc Mông Cổ rạn vỡ",
+    "summary": "Đại Hãn Mông Kha qua đời khi đang vây thành Điếu Ngư. Hai người em tranh ngôi suốt bốn năm, đế quốc không bao giờ liền lại như cũ.",
+    "detail": "Năm 1258 Mông Kha tự cầm quân đánh Nam Tống ở Tứ Xuyên. Thành núi Điếu Ngư ở Hợp Châu cầm chân ông nhiều tháng; tháng 8 năm 1259 ông mất trong doanh trại. Các cánh quân Mông Cổ phải dừng lại để lo việc chọn hãn mới. Năm 1260 Hốt Tất Liệt xưng Đại Hãn ở Khai Bình, còn em út A Lý Bất Ca xưng hãn ở Mông Cổ. Nội chiến kéo dài đến năm 1264 thì A Lý Bất Ca đầu hàng. Hốt Tất Liệt thắng, nhưng các hãn quốc ở phía tây như Kim Trướng, Sát Hợp Đài và Y Nhi ngày càng tự trị. Nam Tống có thêm gần hai mươi năm tồn tại, còn Đại Việt cũng có một quãng nghỉ sau cuộc xâm lược năm 1258.",
+    "significance": 3,
+    "tags": [
+      "chính trị",
+      "chiến tranh"
+    ],
+    "people": [
+      "p-mong-kha",
+      "p-hot-tat-liet"
+    ],
+    "links": [
+      "vn-1258-khang-chien-lan-nhat"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Bản kỷ Hiến Tông (Mông Kha) và Thế Tổ."
+      },
+      {
+        "title": "Rashid al-Din, Tập sử (Jami' al-tawarikh)",
+        "note": "Sử Ba Tư đầu thế kỷ XIV, kể về cái chết của Mông Kha và cuộc tranh ngôi."
+      }
+    ],
+    "disputed": "Nguyên nhân cái chết của Mông Kha không thống nhất: một số nguồn chép ông chết vì bệnh dịch (kiết lỵ hoặc tả), số khác nói ông trúng đạn đá hoặc tên khi vây thành.",
+    "imageIdea": "Thành Điếu Ngư trên mỏm núi giữa ba dòng sông, bên dưới là doanh trại Mông Cổ treo cờ tang."
+  },
+  {
+    "id": "cn-1260-tien-giay-nha-nguyen",
+    "lane": "cn",
+    "yearStart": 1260,
+    "yearEnd": 1287,
+    "title": "Tiền giấy phủ khắp đế quốc Hốt Tất Liệt",
+    "summary": "Hốt Tất Liệt phát hành tiền giấy Trung Thống, dùng thống nhất trên một vùng đất khổng lồ. Marco Polo kinh ngạc khi thấy giấy mua được mọi thứ.",
+    "detail": "Tiền giấy đã có từ thời Tống, nhưng nhà Nguyên là triều đại đầu tiên dùng nó làm đồng tiền chính trên cả nước. Năm 1260, ngay khi lên ngôi, Hốt Tất Liệt cho phát hành Trung Thống sao, lúc đầu được bảo chứng bằng bạc và tơ lụa. Cùng với hệ thống trạm dịch và việc nối dài Đại Vận Hà tới Đại Đô, tiền giấy giúp hàng hoá đi từ nam ra bắc nhanh hơn, thương nhân Trung Á và Ba Tư buôn bán tấp nập. Nhưng in tiền thì dễ: chi phí chiến tranh khiến triều đình in quá tay, phải phát hành loại mới là Chí Nguyên sao năm 1287. Đến giữa thế kỷ XIV, tiền mất giá nghiêm trọng, góp phần làm đời sống dân chúng khốn khó trước khi nhà Nguyên sụp đổ.",
+    "significance": 2,
+    "tags": [
+      "kinh tế"
+    ],
+    "people": [
+      "p-hot-tat-liet",
+      "p-marco-polo"
+    ],
+    "links": [
+      "vn-1396-cai-cach-ho-quy-ly"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử, Thực hoá chí",
+        "note": "Phần chép về tiền giấy (sao pháp) của nhà Nguyên."
+      },
+      {
+        "title": "Richard von Glahn, Fountain of Fortune: Money and Monetary Policy in China, 1000–1700",
+        "note": "Nghiên cứu về tiền tệ Trung Quốc thời Tống – Nguyên – Minh."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Tờ tiền giấy nhà Nguyên in mộc đỏ đặt cạnh nén bạc và súc lụa trên quầy một tiệm buôn."
+  },
+  {
+    "id": "cn-1267-vay-thanh-tuong-duong",
+    "lane": "cn",
+    "yearStart": 1267,
+    "yearEnd": 1273,
+    "title": "Vây thành Tương Dương: chìa khoá mở cửa Nam Tống",
+    "summary": "Quân Mông Cổ vây cặp thành Tương Dương – Phàn Thành nhiều năm trời. Máy bắn đá đối trọng do thợ Hồi giáo chế tạo giúp phá vỡ thế bế tắc.",
+    "detail": "Tương Dương và Phàn Thành nằm hai bên bờ sông Hán, chặn con đường thuỷ dẫn xuống Trường Giang. Hốt Tất Liệt hiểu rằng muốn diệt Nam Tống phải lấy được nơi này. Tướng A Truật cùng hàng tướng người Tống là Lưu Chỉnh cho đắp luỹ vây quanh, đóng chiến thuyền và luyện thuỷ quân, điều mà kỵ binh Mông Cổ trước đó chưa từng giỏi. Quân Tống cố thủ kiên cường, nhiều lần tiếp tế bằng đường sông. Cuối cùng Hốt Tất Liệt xin hãn quốc Y Nhi ở Tây Á gửi hai thợ máy Hồi giáo sang chế loại máy bắn đá đối trọng, ném được những khối đá rất nặng. Đầu năm 1273 Phàn Thành vỡ, không lâu sau tướng giữ Tương Dương là Lã Văn Hoán đầu hàng. Phòng tuyến Nam Tống bị chọc thủng, đường xuống kinh đô Lâm An rộng mở.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "khoa học"
+    ],
+    "people": [
+      "p-hot-tat-liet"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Truyện A Truật, A Lý Hải Nha và phần chép về hai thợ máy Hồi giáo."
+      },
+      {
+        "title": "Tống sử",
+        "note": "Phần chép về việc phòng thủ Tương Dương."
+      }
+    ],
+    "disputed": "Năm bắt đầu cuộc vây thành được tính là 1267 hoặc 1268 tuỳ cách tính. Marco Polo kể rằng gia đình ông giúp chế máy bắn đá, nhưng ông chỉ tới Trung Quốc sau khi thành đã mất nên giới sử học không tin chi tiết này.",
+    "imageIdea": "Cỗ máy bắn đá đối trọng khổng lồ bên bờ sông Hán, phía xa là tường thành Phàn Thành đổ sập."
+  },
+  {
+    "id": "cn-1271-lap-nha-nguyen",
+    "lane": "cn",
+    "yearStart": 1271,
+    "yearEnd": 1271,
+    "title": "Hốt Tất Liệt đặt quốc hiệu Đại Nguyên",
+    "summary": "Vị hãn Mông Cổ chọn một quốc hiệu kiểu Trung Hoa và dựng kinh đô Đại Đô, nay là Bắc Kinh. Người du mục chính thức thành hoàng đế Trung Quốc.",
+    "detail": "Cuối năm 1271, Hốt Tất Liệt ban chiếu đặt quốc hiệu là Đại Nguyên, lấy chữ từ Kinh Dịch. Đây là lần đầu một người không phải gốc Hán lập ra triều đại theo mô hình Trung Hoa mà sau đó cai trị toàn bộ Trung Quốc. Ông cho xây kinh đô mới là Đại Đô từ năm 1267, dùng nhiều quan lại người Hán nhưng vẫn giữ quyền lực cao nhất cho người Mông Cổ và dành nhiều chức vụ tài chính cho người Trung Á. Với các nước láng giềng, nhà Nguyên đòi hỏi gắt gao hơn hẳn nhà Tống: vua phải đích thân sang chầu, gửi con em làm tin, nộp sổ dân, góp quân và nhận quan giám sát. Vua Trần khéo léo trì hoãn những yêu sách ấy suốt nhiều năm.",
+    "significance": 3,
+    "tags": [
+      "chính trị",
+      "ngoại giao"
+    ],
+    "people": [
+      "p-hot-tat-liet"
+    ],
+    "links": [
+      "vn-1272-dai-viet-su-ky",
+      "sea-1287-pagan-sup-do"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Bản kỷ Thế Tổ, chiếu đặt quốc hiệu; An Nam truyện chép các yêu sách với Đại Việt."
+      },
+      {
+        "title": "Lê Tắc, An Nam chí lược",
+        "note": "Chép thư từ, chiếu chỉ qua lại giữa nhà Nguyên và nhà Trần."
+      },
+      {
+        "title": "Morris Rossabi, Khubilai Khan: His Life and Times",
+        "note": "Tiểu sử học thuật về Hốt Tất Liệt."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Hốt Tất Liệt mặc áo bào trắng ngồi trên ngai, sau lưng là bản vẽ thành Đại Đô vuông vức."
+  },
+  {
+    "id": "cn-1274-vien-chinh-nhat-ban",
+    "lane": "cn",
+    "yearStart": 1274,
+    "yearEnd": 1281,
+    "title": "Hai lần vượt biển đánh Nhật Bản, hai lần thất bại",
+    "summary": "Hạm đội Nguyên – Cao Ly hai lần đổ bộ lên đảo Kyushu rồi tan vỡ, lần sau vì một trận bão lớn. Đế quốc Mông Cổ lộ rõ điểm yếu trên biển.",
+    "detail": "Sau khi Nhật Bản nhiều lần từ chối thần phục, Hốt Tất Liệt cho một hạm đội xuất phát từ Cao Ly năm 1274. Quân Nguyên đổ bộ lên vịnh Bác Đa (Hakata), giao chiến với các võ sĩ rồi rút lui, nhiều thuyền đắm trên đường về. Năm 1281, sau khi diệt xong Nam Tống, ông tung ra hai đạo quân lớn hơn nhiều từ Cao Ly và từ miền nam Trung Quốc. Lần này người Nhật đã xây tường đá dọc bờ vịnh. Quân Nguyên bị cầm chân nhiều tuần trên thuyền thì một trận bão lớn ập đến, nhấn chìm phần lớn hạm đội. Người Nhật gọi đó là kamikaze, ngọn gió thần. Chỉ vài năm sau, thuỷ quân Nguyên lại thất bại ở Đại Việt, lần này vì con người chứ không vì bão.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "ngoại giao"
+    ],
+    "people": [
+      "p-hot-tat-liet"
+    ],
+    "links": [
+      "vn-1288-bach-dang",
+      "sea-1293-nguyen-danh-java-majapahit"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử, Nhật Bản truyện",
+        "note": "Phần chính sử nhà Nguyên chép về hai cuộc viễn chinh."
+      },
+      {
+        "title": "Thomas D. Conlan, In Little Need of Divine Intervention",
+        "note": "Nghiên cứu và bản dịch tranh cuộn Mōko shūrai ekotoba về cuộc xâm lược."
+      }
+    ],
+    "disputed": "Số thuyền và quân trong các nguồn cũ (nhất là năm 1281) bị nhiều sử gia cho là phóng đại. Việc có bão lớn năm 1274 hay không cũng còn tranh luận; có học giả cho rằng võ sĩ Nhật chống cự hiệu quả hơn truyền thống vẫn kể.",
+    "imageIdea": "Chiến thuyền Nguyên chao nghiêng giữa sóng bão, trên bờ là bức tường đá và các võ sĩ Nhật giương cung."
+  },
+  {
+    "id": "cn-1275-marco-polo-o-trieu-nguyen",
+    "lane": "cn",
+    "yearStart": 1275,
+    "yearEnd": 1291,
+    "title": "Marco Polo ở triều đình Hốt Tất Liệt",
+    "summary": "Chàng trai thành Venice theo cha và chú tới Trung Quốc, sống khoảng mười bảy năm dưới triều Nguyên. Cuốn sách của ông khiến châu Âu mơ về phương Đông.",
+    "detail": "Marco Polo rời Venice năm 1271 khi mới mười bảy tuổi, đi qua Ba Tư và Trung Á, tới triều đình Hốt Tất Liệt vào khoảng năm 1275. Theo lời ông kể, ông được Đại Hãn tin dùng, cử đi nhiều nơi trong đế quốc. Khoảng năm 1291, gia đình Polo theo đoàn thuyền hộ tống một công chúa Mông Cổ sang Ba Tư rồi về tới Venice năm 1295. Sau đó, khi bị giam ở Genova, ông kể lại chuyến đi cho nhà văn Rustichello chép thành sách. Cuốn sách tả tiền giấy, than đá, hệ thống trạm dịch, các thành phố lớn như Hàng Châu, và nhắc cả tới Champa. Chuyến đi của ông chỉ có thể thực hiện vì đế quốc Mông Cổ đã nối liền con đường từ Địa Trung Hải tới Thái Bình Dương.",
+    "significance": 2,
+    "tags": [
+      "văn hoá",
+      "ngoại giao",
+      "kinh tế"
+    ],
+    "people": [
+      "p-marco-polo",
+      "p-hot-tat-liet"
+    ],
+    "links": [
+      "eu-1271-marco-polo"
+    ],
+    "sources": [
+      {
+        "title": "Marco Polo và Rustichello da Pisa, Sách về những kỳ quan thế giới (Il Milione)",
+        "note": "Nguồn gốc, tồn tại qua nhiều bản chép tay khác nhau."
+      },
+      {
+        "title": "Hans Ulrich Vogel, Marco Polo Was in China",
+        "note": "Đối chiếu mô tả của Polo về tiền tệ, muối với tư liệu nhà Nguyên."
+      }
+    ],
+    "disputed": "Các nguồn Trung Quốc không nhắc tên Marco Polo nên từng có học giả nghi ngờ ông đã tới Trung Quốc; đa số sử gia ngày nay tin là có, nhưng cho rằng ông phóng đại vai trò của mình. Các mốc 1275 và 1291 là ước tính.",
+    "imageIdea": "Chàng trai châu Âu cầm tờ tiền giấy ngắm nghía giữa khu chợ Đại Đô đông đúc lạc đà và thương nhân."
+  },
+  {
+    "id": "cn-1279-nhai-mon-nam-tong-diet-vong",
+    "lane": "cn",
+    "yearStart": 1276,
+    "yearEnd": 1279,
+    "title": "Trận Nhai Môn: Nam Tống diệt vong",
+    "summary": "Kinh đô Lâm An đầu hàng năm 1276; ba năm sau, triều đình Tống lưu vong bị đánh tan trên biển Nhai Môn. Mông Cổ làm chủ toàn bộ Trung Quốc.",
+    "detail": "Sau khi mất Tương Dương, phòng tuyến Trường Giang sụp đổ. Đầu năm 1276 quân Nguyên do Bá Nhan chỉ huy tới Lâm An, thái hậu đem vị vua nhỏ tuổi ra hàng. Một số đại thần đưa hai hoàng tử khác chạy xuống phía nam, lập triều đình lưu vong trên thuyền. Tháng 3 năm 1279, thuỷ quân Nguyên của Trương Hoằng Phạm phá tan hạm đội Tống ở Nhai Môn, một cửa biển ở Quảng Đông. Thừa tướng Lục Tú Phu cõng vị vua bé nhảy xuống biển. Văn Thiên Tường, bị bắt từ cuối năm 1278, từ chối làm quan cho nhà Nguyên và bị xử tử năm 1283. Một số người Tống vượt biển sang Đại Việt nương nhờ nhà Trần. Rảnh tay ở Trung Quốc, Hốt Tất Liệt quay sang ép Đại Việt và Champa mạnh hơn.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh",
+      "chính trị"
+    ],
+    "people": [
+      "p-hot-tat-liet",
+      "p-van-thien-tuong"
+    ],
+    "links": [
+      "vn-1282-binh-than",
+      "sea-1282-nguyen-danh-champa",
+      "vn-1285-khang-chien-lan-hai"
+    ],
+    "sources": [
+      {
+        "title": "Tống sử",
+        "note": "Bản kỷ các vua cuối Tống; truyện Văn Thiên Tường, Lục Tú Phu, Trương Thế Kiệt."
+      },
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Chép việc người Tống đem thuyền sang xin nương nhờ Đại Việt (năm 1274) và người Tống trong quân Trần Nhật Duật (năm 1285)."
+      },
+      {
+        "title": "The Cambridge History of China, tập 5: The Sung Dynasty and Its Precursors, 907–1279",
+        "note": "Chương về sự sụp đổ của Nam Tống."
+      }
+    ],
+    "disputed": "Số thuyền và số người chết ở Nhai Môn trong sử cũ (hàng nghìn thuyền, khoảng mười vạn người) khó kiểm chứng và có thể bị phóng đại.",
+    "imageIdea": "Những chiến thuyền Tống xích vào nhau giữa biển khói, một vị quan cõng đứa trẻ mặc hoàng bào đứng ở mạn thuyền."
+  },
+  {
+    "id": "cn-1294-hot-tat-liet-qua-doi",
+    "lane": "cn",
+    "yearStart": 1294,
+    "yearEnd": 1294,
+    "title": "Hốt Tất Liệt qua đời, nhà Nguyên bãi binh",
+    "summary": "Vị hoàng đế già mất khi đang chuẩn bị đánh Đại Việt thêm lần nữa. Cháu nội ông lên ngôi và lập tức huỷ kế hoạch viễn chinh.",
+    "detail": "Những năm cuối đời Hốt Tất Liệt chứng kiến hàng loạt thất bại ở xa: Nhật Bản năm 1281, Champa, Đại Việt năm 1285 và 1288, rồi Java năm 1293. Không chịu bỏ cuộc, năm 1293 ông giữ sứ thần nhà Trần lại và sai tướng Lưu Quốc Kiệt tập hợp quân, thuyền, lương thực để đánh Đại Việt lần nữa. Đầu năm 1294 ông qua đời ở Đại Đô, thọ gần tám mươi tuổi. Cháu nội là Thiết Mộc Nhi lên ngôi, tức Nguyên Thành Tông, ra lệnh bãi binh và cho sứ Đại Việt về nước. Từ đó hai nước nhìn chung giữ quan hệ triều cống hoà bình cho đến khi nhà Nguyên sụp đổ. Thời kỳ bành trướng của đế quốc Mông Cổ ở phương Đông khép lại.",
+    "significance": 2,
+    "tags": [
+      "chính trị",
+      "ngoại giao",
+      "chiến tranh"
+    ],
+    "people": [
+      "p-hot-tat-liet",
+      "p-nguyen-thanh-tong"
+    ],
+    "links": [
+      "vn-1288-bach-dang",
+      "sea-1293-nguyen-danh-java-majapahit",
+      "sea-1296-chu-dat-quan-angkor"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Bản kỷ Thế Tổ, Thành Tông và An Nam truyện."
+      },
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Chép việc sứ thần Đào Tử Kỳ bị giữ lại rồi được thả sau khi Nguyên Thành Tông lên ngôi."
+      },
+      {
+        "title": "Lê Tắc, An Nam chí lược",
+        "note": "Chép chiếu của Nguyên Thành Tông gửi vua Trần."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Bến thuyền chiến bỏ dở bên sông, những con thuyền đóng nửa chừng phủ bạt dưới trời tuyết."
+  },
+  {
+    "id": "cn-1338-dich-hach-lan-rong",
+    "lane": "cn",
+    "yearStart": 1338,
+    "yearEnd": 1353,
+    "title": "Dịch hạch lan theo những con đường Mông Cổ",
+    "summary": "Dịch hạch bùng phát ở Trung Á rồi theo đường buôn tới châu Âu, thành Cái Chết Đen. Trung Quốc cũng liên tiếp gặp đại dịch trong những năm này.",
+    "detail": "Đế quốc Mông Cổ nối liền Á – Âu bằng đường buôn và trạm dịch; hàng hoá đi nhanh hơn, mầm bệnh cũng vậy. Năm 2022, các nhà khoa học tìm thấy vi khuẩn dịch hạch trong hài cốt ở một nghĩa địa gần hồ Issyk-Kul thuộc Kyrgyzstan ngày nay, nơi bia mộ ghi nhiều người chết vì dịch vào năm 1338–1339. Vùng này khi ấy thuộc hãn quốc Sát Hợp Đài. Khoảng mười năm sau, bệnh tới Biển Đen rồi tràn vào châu Âu. Ở Trung Quốc, chính sử nhà Nguyên chép nhiều trận dịch lớn trong các thập niên 1340 và 1350, cùng lúc với lũ lụt và đói kém. Dân số giảm, lòng dân oán thán, tạo thêm sức ép lên một triều đình vốn đã suy yếu.",
+    "significance": 2,
+    "tags": [
+      "xã hội",
+      "khoa học"
+    ],
+    "people": [],
+    "links": [
+      "eu-1347-cai-chet-den"
+    ],
+    "sources": [
+      {
+        "title": "Maria A. Spyrou và cộng sự, \"The source of the Black Death in fourteenth-century central Eurasia\", Nature (2022)",
+        "note": "Nghiên cứu ADN cổ từ các ngôi mộ năm 1338–1339 gần hồ Issyk-Kul."
+      },
+      {
+        "title": "Nguyên sử, Ngũ hành chí",
+        "note": "Chép các trận dịch, lũ lụt, đói kém cuối thời Nguyên."
+      },
+      {
+        "title": "William H. McNeill, Plagues and Peoples",
+        "note": "Giả thuyết kinh điển về vai trò của đế quốc Mông Cổ trong việc lan truyền dịch bệnh."
+      }
+    ],
+    "disputed": "Chưa có bằng chứng chắc chắn rằng các trận dịch ở Trung Quốc thế kỷ XIV là dịch hạch: sử cũ không tả triệu chứng rõ ràng. Nơi phát sinh và đường lan của Cái Chết Đen vẫn đang được tranh luận, và con số người chết ở Trung Quốc không thể xác định.",
+    "imageIdea": "Đoàn lạc đà băng qua thảo nguyên, bóng đổ dài phía sau hoá thành hình đàn chuột."
+  },
+  {
+    "id": "cn-1351-khoi-nghia-khan-do",
+    "lane": "cn",
+    "yearStart": 1351,
+    "yearEnd": 1351,
+    "title": "Khởi nghĩa Khăn Đỏ bùng nổ",
+    "summary": "Giữa lúc hàng vạn dân phu bị bắt đi trị thuỷ sông Hoàng Hà, tín đồ Bạch Liên chít khăn đỏ nổi dậy. Ngọn lửa lan khắp Trung Quốc cho tới khi nhà Nguyên sụp đổ.",
+    "detail": "Từ năm 1344 sông Hoàng Hà vỡ đê, đổi dòng, gây lụt và đói trên diện rộng. Năm 1351 triều đình nhà Nguyên huy động một lượng dân phu rất lớn để nắn lại dòng sông. Giữa cảnh lao dịch nặng nề và tiền giấy mất giá, giáo phái Bạch Liên truyền tin Phật Di Lặc sắp giáng thế, Minh Vương sắp xuất hiện. Thủ lĩnh Hàn Sơn Đồng bị bắt giết trước khi kịp khởi sự, nhưng Lưu Phúc Thông vẫn dấy binh ở vùng sông Hoài. Nghĩa quân chít khăn đỏ nên được gọi là Hồng Cân quân. Nhiều nhóm khác nổi lên theo ở khắp miền trung và miền nam. Năm 1352, một chàng trai nghèo từng đi tu tên Chu Nguyên Chương gia nhập một cánh quân Khăn Đỏ.",
+    "significance": 2,
+    "tags": [
+      "xã hội",
+      "chiến tranh",
+      "tôn giáo"
+    ],
+    "people": [
+      "p-chu-nguyen-chuong"
+    ],
+    "links": [
+      "vn-1344-doi-kem-va-noi-day"
+    ],
+    "sources": [
+      {
+        "title": "Nguyên sử",
+        "note": "Bản kỷ Thuận Đế; Hà cừ chí chép việc trị thuỷ Hoàng Hà năm 1351."
+      },
+      {
+        "title": "The Cambridge History of China, tập 7: The Ming Dynasty, 1368–1644, phần 1",
+        "note": "Chương mở đầu về các cuộc nổi dậy cuối thời Nguyên."
+      }
+    ],
+    "disputed": "Chuyện nghĩa quân chôn sẵn tượng người đá một mắt để dân phu đào được là lời truyền trong sử cũ, khó kiểm chứng. Số dân phu trị thuỷ thường được dẫn theo Nguyên sử là khoảng mười lăm vạn.",
+    "imageIdea": "Đám đông dân phu bên bờ sông đục ngầu, tay cầm cuốc xẻng, đầu chít khăn đỏ rực."
+  },
+  {
+    "id": "cn-1363-thuy-chien-ho-ba-duong",
+    "lane": "cn",
+    "yearStart": 1363,
+    "yearEnd": 1363,
+    "title": "Hồ Bà Dương: thuyền nhỏ thắng chiến thuyền lớn",
+    "summary": "Chu Nguyên Chương dùng thuyền nhỏ và hoả công đánh bại hạm đội lớn của Trần Hữu Lượng. Đối thủ mạnh nhất của ông trên Trường Giang bị loại.",
+    "detail": "Khi nhà Nguyên suy yếu, các thủ lĩnh nổi dậy quay sang đánh lẫn nhau. Mạnh nhất ở trung lưu Trường Giang là Trần Hữu Lượng, tự xưng hoàng đế nước Hán, có những chiến thuyền nhiều tầng rất lớn. Giữa năm 1363, ông đem hạm đội vây Nam Xương; cuối mùa hè Chu Nguyên Chương kéo quân tới cứu và hai bên giao chiến nhiều tuần trên hồ Bà Dương. Thuyền của Chu nhỏ hơn nhưng linh hoạt, lại gặp gió thuận để phóng thuyền lửa. Trần Hữu Lượng trúng tên chết khi tìm đường phá vây. Đại Việt sử ký toàn thư chú rằng Trần Hữu Lượng là con Trần Ích Tắc, vị tôn thất nhà Trần đã theo hàng quân Nguyên, và chép việc ông sai sứ sang xin hoà thân, về sau xin viện binh nhưng nhà Trần không giúp.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "chính trị"
+    ],
+    "people": [
+      "p-chu-nguyen-chuong"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Minh sử",
+        "note": "Bản kỷ Thái Tổ và truyện Trần Hữu Lượng."
+      },
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Chép việc Trần Hữu Lượng sai sứ sang xin hoà thân (năm 1354, kèm lời chú ông là con Trần Ích Tắc) và xin quân nhưng không được (năm 1361)."
+      },
+      {
+        "title": "Edward L. Dreyer, \"The Poyang Campaign, 1363\", trong Chinese Ways in Warfare",
+        "note": "Nghiên cứu quân sự chi tiết về chiến dịch."
+      }
+    ],
+    "disputed": "Quân số hai bên trong sử cũ (hàng chục vạn người) bị coi là phóng đại. Việc Trần Hữu Lượng là con Trần Ích Tắc chỉ thấy trong lời chú của sử Việt; sử Trung Quốc chép ông xuất thân từ một gia đình đánh cá ở Hồ Bắc, nên phần lớn sử gia không tin.",
+    "imageIdea": "Những chiếc thuyền lửa nhỏ lao vào dãy lâu thuyền nhiều tầng trên mặt hồ đỏ rực lúc hoàng hôn."
+  },
+  {
+    "id": "cn-1368-chu-nguyen-chuong-lap-nha-minh",
+    "lane": "cn",
+    "yearStart": 1368,
+    "yearEnd": 1368,
+    "title": "Từ nông dân mồ côi thành hoàng đế: nhà Minh ra đời",
+    "summary": "Người nông dân mồ côi lên ngôi hoàng đế ở Nam Kinh, quân Minh chiếm Đại Đô. Triều đình Mông Cổ rút về thảo nguyên sau gần một thế kỷ.",
+    "detail": "Đầu năm 1368, Chu Nguyên Chương xưng đế ở Ứng Thiên (Nam Kinh), đặt quốc hiệu Đại Minh, niên hiệu Hồng Vũ. Mùa thu năm ấy tướng Từ Đạt tiến ra bắc; hoàng đế nhà Nguyên bỏ Đại Đô chạy về thảo nguyên, nơi con cháu ông còn duy trì triều đình thường gọi là Bắc Nguyên. Hồng Vũ là một trong số rất ít hoàng đế Trung Quốc xuất thân bần nông. Ông khuyến khích khai hoang, cho đo đạc ruộng đất, lập sổ hộ tịch, tập trung quyền lực vào tay mình và trừng phạt quan lại rất nặng tay. Theo Đại Việt sử ký toàn thư, ngay trong năm 1368 nhà Minh sai sứ sang báo tin lên ngôi và nhà Trần cử sứ đáp lễ. Nhưng chưa đầy bốn mươi năm sau, chính nhà Minh sẽ đem quân sang chiếm Đại Việt dưới thời nhà Hồ.",
+    "significance": 3,
+    "tags": [
+      "chính trị",
+      "chiến tranh",
+      "ngoại giao"
+    ],
+    "people": [
+      "p-chu-nguyen-chuong"
+    ],
+    "links": [
+      "sea-1371-che-bong-nga-danh-thang-long",
+      "vn-1400-nha-ho-thay-nha-tran",
+      "sea-1400-malacca-ra-doi"
+    ],
+    "sources": [
+      {
+        "title": "Minh sử",
+        "note": "Bản kỷ Thái Tổ và An Nam truyện."
+      },
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Chép việc nhà Minh sai sứ sang năm 1368 và nhà Trần cử sứ đáp lễ."
+      },
+      {
+        "title": "The Cambridge History of China, tập 7: The Ming Dynasty, 1368–1644, phần 1",
+        "note": "Chương về sự thành lập nhà Minh và triều Hồng Vũ."
+      }
+    ],
+    "disputed": "Mốc trao đổi sứ thần lệch nhau giữa các nguồn: Toàn thư chép cả hai việc dưới năm 1368, còn sử nhà Minh ghi sứ Minh lên đường cuối năm 1368 và sứ nhà Trần tới Nam Kinh năm 1369.",
+    "imageIdea": "Một vị hoàng đế gương mặt khắc khổ đứng trên tường thành Nam Kinh, phía bắc xa xa là đoàn kỵ binh Mông Cổ rút đi."
+  }
+]

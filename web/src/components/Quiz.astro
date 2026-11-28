@@ -1,0 +1,51 @@
+---
+import Glyph from './Glyph.astro';
+import { loadPeriod } from '../lib/data';
+const { quiz } = loadPeriod();
+const L = ['A', 'B', 'C', 'D'];
+---
+<section class="section" id="do-vui" aria-labelledby="quiz-title">
+  <div class="wrap wrap--narrow">
+    <h2 id="quiz-title">Đố vui</h2>
+    <p class="section-lead">{quiz.length} câu, không cần đăng nhập, không lưu điểm.</p>
+    {quiz.length === 0 && <p class="empty">Chưa có câu đố cho giai đoạn này.</p>}
+    {quiz.length > 0 && (
+      <div class="quiz" data-quiz data-total={quiz.length}>
+        <ol class="quiz-list">
+          {quiz.map((q, qi) => (
+            <li class="q" data-answer={q.answerIndex}>
+              <p class="q-count yr">Câu {qi + 1}/{quiz.length}</p>
+              <h3 class="q-text" id={`q-${q.id}`}>{q.question}</h3>
+              <div class="q-opts" role="group" aria-labelledby={`q-${q.id}`}>
+                {q.options.map((o, oi) => (
+                  <button type="button" class="q-opt js-only" data-i={oi}>
+                    <span class="q-letter" aria-hidden="true">{L[oi]}</span>
+                    <span class="q-opt-text">{o}</span>
+                    <span class="q-mark sr-only"></span>
+                  </button>
+                ))}
+              </div>
+              <div class="q-explain" hidden tabindex="-1">
+                <p class="q-verdict"></p>
+                <p>{q.explain}</p>
+                <div class="q-actions">
+                  <a class="btn btn--quiet" data-event={q.eventId} href={`#e=${q.eventId}`}>Xem sự kiện</a>
+                  <button type="button" class="btn q-next">{qi === quiz.length - 1 ? 'Xem điểm' : 'Câu tiếp theo'}</button>
+                </div>
+              </div>
+              <noscript>
+                <ol class="q-plain" type="A">{q.options.map((o) => <li>{o}</li>)}</ol>
+                <details><summary>Xem đáp án</summary><p><strong>{L[q.answerIndex]}. {q.options[q.answerIndex]}</strong></p><p>{q.explain}</p><p><a href={`#e=${q.eventId}`}>Xem sự kiện</a></p></details>
+              </noscript>
+            </li>
+          ))}
+        </ol>
+        <div class="quiz-end" hidden tabindex="-1">
+          <div class="quiz-badge"><Glyph lane="vn" /><span class="quiz-score yr"></span></div>
+          <p class="quiz-end-text"></p>
+          <button type="button" class="btn quiz-restart">Làm lại</button>
+        </div>
+      </div>
+    )}
+  </div>
+</section>

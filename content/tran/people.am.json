@@ -1,0 +1,6 @@
+[
+  {"id": "p-manco-capac", "lane": "am", "name": "Manco Cápac", "born": null, "died": null, "role": "Vua sáng lập Cusco theo truyền thuyết Inca", "oneLiner": "Vị tổ huyền thoại của người Inca, tương truyền là con thần Mặt Trời, cắm gậy vàng chọn đất lập Cusco."},
+  {"id": "p-hunac-ceel", "lane": "am", "name": "Hunac Ceel", "born": null, "died": null, "role": "Thủ lĩnh Mayapán (bán truyền thuyết)", "oneLiner": "Nhân vật trong các sách Chilam Balam, được kể là người đưa Mayapán lên thay thế Chichén Itzá."},
+  {"id": "p-tenoch", "lane": "am", "name": "Tenoch", "born": null, "died": null, "role": "Thủ lĩnh người Mexica (bán truyền thuyết)", "oneLiner": "Vị thủ lĩnh tương truyền dẫn người Mexica đến hòn đảo giữa hồ Texcoco; tên ông gắn với tên thành Tenochtitlan."},
+  {"id": "p-acamapichtli", "lane": "am", "name": "Acamapichtli", "born": null, "died": 1395, "role": "Tlatoani đầu tiên của Tenochtitlan", "oneLiner": "Vị vua mở đầu vương triều Mexica, trị vì khi Tenochtitlan còn là chư hầu của Azcapotzalco."}
+]

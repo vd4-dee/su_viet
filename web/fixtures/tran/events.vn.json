@@ -1,0 +1,146 @@
+[
+  {
+    "id": "vn-1225-nha-tran-thanh-lap",
+    "lane": "vn",
+    "yearStart": 1225,
+    "yearEnd": 1226,
+    "title": "Lý Chiêu Hoàng nhường ngôi, nhà Trần ra đời",
+    "summary": "Nữ hoàng nhỏ tuổi Lý Chiêu Hoàng nhường ngôi cho chồng là Trần Cảnh. Nhà Lý kết thúc mà không có chiến tranh, nhà Trần bắt đầu 175 năm trị vì.",
+    "detail": "Đầu thế kỷ 13, nhà Lý suy yếu, nhiều thế lực địa phương nổi lên. Họ Trần, vốn làm nghề chài lưới ở vùng Hải Ấp, dần nắm quân đội và triều chính. Vua Lý Huệ Tông không có con trai nên truyền ngôi cho con gái út là Chiêu Thánh, tức Lý Chiêu Hoàng. Trần Thủ Độ đưa cháu mình là Trần Cảnh vào cung rồi sắp xếp cuộc hôn nhân với nữ hoàng. Tháng Chạp năm Ất Dậu, Chiêu Hoàng xuống chiếu nhường ngôi cho chồng. Trần Cảnh lên ngôi, về sau được gọi là Trần Thái Tông, còn quyền điều hành thực tế nằm trong tay Thái sư Trần Thủ Độ. Cuộc đổi ngôi diễn ra trong cung, không qua một trận đánh nào.",
+    "significance": 3,
+    "tags": [
+      "chính trị"
+    ],
+    "people": [
+      "p-tran-thai-tong"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Kỷ nhà Lý, phần Chiêu Hoàng; kỷ nhà Trần, phần Thái Tông."
+      }
+    ],
+    "disputed": "Tháng Chạp năm Ất Dậu rơi vào đầu năm 1226 dương lịch, nên sách ghi 1225 hoặc 1226.",
+    "imageIdea": "Hai đứa trẻ mặc triều phục trong cung điện, phía sau là bóng một vị thái sư."
+  },
+  {
+    "id": "vn-1258-khang-chien-lan-nhat",
+    "lane": "vn",
+    "yearStart": 1258,
+    "yearEnd": 1258,
+    "title": "Kháng chiến lần thứ nhất chống quân Mông Cổ",
+    "summary": "Đầu năm 1258, kỵ binh Mông Cổ từ Vân Nam tràn xuống và chiếm Thăng Long. Chưa đầy hai tuần sau, quân Trần phản công ở Đông Bộ Đầu, buộc đối phương rút lui.",
+    "detail": "Sau khi chiếm nước Đại Lý ở Vân Nam, tướng Mông Cổ Ngột Lương Hợp Thai gửi sứ sang dụ hàng, triều Trần giam sứ lại. Giữa tháng 1 năm 1258, quân Mông Cổ theo đường sông Hồng tiến xuống. Trận đầu ở Bình Lệ Nguyên, voi chiến Đại Việt không cản nổi kỵ binh, vua Trần Thái Tông phải rút lui. Triều đình bỏ trống Thăng Long, lui về vùng Thiên Mạc. Quân Mông Cổ vào kinh thành nhưng thiếu lương thực và không quen khí hậu. Cuối tháng 1, vua và thái tử đem thuyền ngược sông đánh úp ở Đông Bộ Đầu. Quân Mông Cổ rút về Vân Nam. Đây là lần đầu Đại Việt chạm trán đế quốc lớn nhất thời bấy giờ.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh",
+      "ngoại giao"
+    ],
+    "people": [
+      "p-tran-thai-tong"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Kỷ Trần Thái Tông."
+      },
+      {
+        "title": "Nguyên sử",
+        "note": "Truyện Ngột Lương Hợp Thai và An Nam truyện."
+      }
+    ],
+    "disputed": "Số quân Mông Cổ không rõ; sử hai bên cũng kể khác nhau về lý do rút quân.",
+    "imageIdea": "Thuyền chiến Đại Việt áp vào bến Đông Bộ Đầu trong đêm."
+  },
+  {
+    "id": "vn-1285-khang-chien-lan-hai",
+    "lane": "vn",
+    "yearStart": 1285,
+    "yearEnd": 1285,
+    "title": "Kháng chiến lần hai: từ rút lui đến phản công",
+    "summary": "Năm 1285, quân Nguyên do Thoát Hoan chỉ huy tràn vào từ phía bắc, Toa Đô đánh lên từ Champa. Quân Trần rút lui rồi phản công ở Hàm Tử, Chương Dương, Tây Kết.",
+    "detail": "Đầu năm 1285, hoàng tử Thoát Hoan đem đại quân vượt biên giới, trong khi cánh quân của Toa Đô từ Champa đánh ngược ra. Bị ép từ hai phía, triều Trần bỏ Thăng Long, làm vườn không nhà trống và rút về vùng biển. Một số tôn thất ra hàng, nhưng Trần Hưng Đạo vẫn giữ được lực lượng chủ lực. Sang mùa hè, quân Nguyên mệt mỏi vì thiếu lương và bệnh dịch. Quân Trần phản công liên tiếp ở Hàm Tử, Chương Dương rồi Tây Kết, nơi Toa Đô tử trận. Thoát Hoan phải rút chạy về nước. Các con số về quân Nguyên trong sử cũ rất lớn và nhiều nhà nghiên cứu cho là đã được phóng đại.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh"
+    ],
+    "people": [
+      "p-tran-hung-dao",
+      "p-tran-nhan-tong"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Kỷ Trần Nhân Tông."
+      },
+      {
+        "title": "Nguyên sử",
+        "note": "An Nam truyện."
+      },
+      {
+        "title": "Lê Tắc, An Nam chí lược",
+        "note": "Ghi chép của một người Việt theo phía nhà Nguyên."
+      }
+    ],
+    "disputed": "Con số 50 vạn quân Nguyên trong sử cũ bị nhiều nhà nghiên cứu coi là phóng đại.",
+    "imageIdea": "Đoàn thuyền Đại Việt xuôi sông Hồng tiến về bến Chương Dương."
+  },
+  {
+    "id": "vn-1288-bach-dang",
+    "lane": "vn",
+    "yearStart": 1287,
+    "yearEnd": 1288,
+    "title": "Vân Đồn và Bạch Đằng: chiến thắng lần ba",
+    "summary": "Mất đoàn thuyền lương ở Vân Đồn, quân Nguyên phải rút. Tháng 4 năm 1288, đoàn thuyền rút lui mắc vào bãi cọc trên sông Bạch Đằng lúc triều xuống.",
+    "detail": "Cuối năm 1287, quân Nguyên sang đánh lần thứ ba, lần này có một đoàn thuyền lớn chở lương đi đường biển. Trần Khánh Dư đón đánh đoàn thuyền lương của Trương Văn Hổ ở vùng Vân Đồn, khiến quân Nguyên ở Thăng Long thiếu ăn. Đầu năm 1288, Thoát Hoan quyết định rút quân theo hai đường thuỷ, bộ. Trần Hưng Đạo cho đóng cọc gỗ ở cửa sông Bạch Đằng, nhử thuyền địch vào lúc nước triều lên rồi phản công khi triều rút. Thuyền vướng cọc, bị đánh từ nhiều phía. Tướng Ô Mã Nhi bị bắt sống. Sau trận này, nhà Nguyên không tổ chức được cuộc tiến công nào nữa vào Đại Việt.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh"
+    ],
+    "people": [
+      "p-tran-hung-dao",
+      "p-tran-nhan-tong"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Kỷ Trần Nhân Tông."
+      },
+      {
+        "title": "Nguyên sử",
+        "note": "An Nam truyện."
+      }
+    ],
+    "disputed": "Số thuyền bị bắt và số quân thiệt hại trong các sử liệu không thống nhất.",
+    "imageIdea": "Mặt sông lúc triều rút, những đầu cọc gỗ nhô lên giữa đoàn thuyền lớn."
+  },
+  {
+    "id": "vn-1400-nha-ho-thay-nha-tran",
+    "lane": "vn",
+    "yearStart": 1400,
+    "yearEnd": 1400,
+    "title": "Năm 1400: nhà Trần kết thúc, nhà Hồ thành lập",
+    "summary": "Hồ Quý Ly truất ngôi vua nhỏ Trần Thiếu Đế, tự lên làm vua và đổi quốc hiệu thành Đại Ngu. Triều Trần chấm dứt sau 175 năm.",
+    "detail": "Từ cuối thế kỷ 14, quyền lực triều Trần dần rơi vào tay Hồ Quý Ly, một ngoại thích có hai người cô là phi của vua Trần Minh Tông. Ông cho phát hành tiền giấy, hạn chế ruộng tư, đổi phép thi cử và dời đô vào Thanh Hoá. Năm 1399, nhiều tôn thất và tướng lĩnh mưu trừ ông nhưng thất bại và bị giết. Năm 1400, Hồ Quý Ly truất ngôi Trần Thiếu Đế, khi ấy còn là một đứa trẻ và cũng là cháu ngoại của ông, rồi tự lên ngôi. Quốc hiệu đổi thành Đại Ngu. Chưa đầy một năm sau, ông nhường ngôi cho con là Hồ Hán Thương nhưng vẫn nắm quyền quyết định.",
+    "significance": 3,
+    "tags": [
+      "chính trị"
+    ],
+    "people": [
+      "p-ho-quy-ly"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Đại Việt sử ký toàn thư",
+        "note": "Kỷ nhà Trần, phần Thiếu Đế và phụ chép họ Hồ."
+      }
+    ],
+    "disputed": "Sử cũ gọi đây là cuộc tiếm ngôi; nhiều nhà sử học hiện đại nhìn Hồ Quý Ly như một nhà cải cách.",
+    "imageIdea": "Toà thành đá Tây Đô với cổng vòm lớn dưới trời chiều."
+  }
+]

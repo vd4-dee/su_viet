@@ -1,0 +1,46 @@
+{
+  "title": "Nhà Trần giữa thế giới, 1225–1400",
+  "tagline": "Khi quân Trần đóng cọc trên sông Bạch Đằng, Champa, Angkor, Trung Quốc, châu Âu và châu Mỹ đang làm gì?",
+  "intro": "Lịch sử nhà Trần thường được kể riêng một mình. Ở đây, từng sự kiện của Đại Việt được đặt cạnh những gì diễn ra cùng lúc ở các nước láng giềng Đông Nam Á, ở Trung Quốc và đế quốc Mông Cổ, ở châu Âu và châu Mỹ, trên cùng một trục thời gian từ năm 1200 đến năm 1400.",
+  "keyNumbers": [
+    {
+      "value": "175",
+      "label": "năm nhà Trần trị vì, từ 1225 đến 1400"
+    },
+    {
+      "value": "3",
+      "label": "lần đánh lui quân Mông – Nguyên: 1258, 1285, 1288"
+    },
+    {
+      "value": "5",
+      "label": "vùng đất đặt cạnh nhau trên một trục thời gian"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "vn",
+      "name": "Đại Việt",
+      "blurb": "Nhà Trần từ lúc thay nhà Lý đến khi nhường chỗ cho nhà Hồ."
+    },
+    {
+      "id": "sea",
+      "name": "Đông Nam Á",
+      "blurb": "Champa, Chân Lạp (Angkor), Xiêm, Pagan, Majapahit: những láng giềng gần nhất."
+    },
+    {
+      "id": "cn",
+      "name": "Trung Quốc & Mông Cổ",
+      "blurb": "Đế quốc Mông Cổ, nhà Nguyên rồi nhà Minh."
+    },
+    {
+      "id": "eu",
+      "name": "Châu Âu",
+      "blurb": "Từ Magna Carta đến Cái Chết Đen và Chiến tranh Trăm năm."
+    },
+    {
+      "id": "am",
+      "name": "Châu Mỹ",
+      "blurb": "Người Maya, Mexica, Pueblo, Inca trước khi người châu Âu tới."
+    }
+  ]
+}

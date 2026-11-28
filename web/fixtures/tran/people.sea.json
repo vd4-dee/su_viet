@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p-che-man",
+    "lane": "sea",
+    "name": "Chế Mân (Jaya Simhavarman III)",
+    "born": null,
+    "died": 1307,
+    "role": "Vua Champa",
+    "oneLiner": "Thái tử Harijit từng chống quân Nguyên, về sau cưới công chúa Huyền Trân của Đại Việt."
+  },
+  {
+    "id": "p-raden-wijaya",
+    "lane": "sea",
+    "name": "Raden Wijaya",
+    "born": null,
+    "died": 1309,
+    "role": "Vua sáng lập Majapahit ở Java",
+    "oneLiner": "Mượn sức quân Nguyên để diệt kẻ thù rồi quay lại đuổi chính đạo quân ấy."
+  },
+  {
+    "id": "p-ramathibodi-i",
+    "lane": "sea",
+    "name": "Ramathibodi I (U Thong)",
+    "born": null,
+    "died": 1369,
+    "role": "Vua sáng lập Ayutthaya",
+    "oneLiner": "Chọn hòn đảo giữa ba dòng sông làm kinh đô mới của người Thái."
+  }
+]

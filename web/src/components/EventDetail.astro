@@ -1,0 +1,75 @@
+---
+import Glyph from './Glyph.astro';
+import EventChip from './EventChip.astro';
+import { fmtLife, fmtYears, LANE_META } from '../lib/lanes';
+import { loadPeriod, type TimelineEvent } from '../lib/data';
+import { nearbyEvents } from '../lib/timeline';
+interface Props { event: TimelineEvent }
+const { event: e } = Astro.props;
+const data = loadPeriod();
+const people = e.people.map((id) => data.peopleById.get(id)!).filter(Boolean);
+const links = e.links.map((id) => data.eventsById.get(id)!).filter(Boolean);
+const nearby = links.length ? [] : nearbyEvents(e, data.events);
+---
+<article class="detail" id={`chi-tiet-${e.id}`} data-lane={e.lane} data-title={e.title}>
+  <p class="detail-meta">
+    <Glyph lane={e.lane} />
+    <span>{LANE_META[e.lane].name}</span>
+    <span class="yr">{fmtYears(e.yearStart, e.yearEnd)}</span>
+  </p>
+  <h3 class="detail-title">{e.title}</h3>
+  {e.disputed && (
+    <details class="disputed">
+      <summary><span class="disputed-badge">Còn tranh luận</span><span class="disputed-hint">xem ghi chú</span></summary>
+      <p>{e.disputed}</p>
+    </details>
+  )}
+  <p class="detail-sum">{e.summary}</p>
+  <p class="detail-body">{e.detail}</p>
+  {e.tags.length > 0 && (
+    <ul class="tags" aria-label="Chủ đề">
+      {e.tags.map((t) => <li>{t}</li>)}
+    </ul>
+  )}
+  {people.length > 0 && (
+    <section class="detail-block">
+      <h4>Nhân vật</h4>
+      <ul class="person-chips">
+        {people.map((p) => (
+          <li>
+            <a class="person-chip" href={`#nv-${p.id}`} data-person={p.id}>
+              <span class="person-chip-name">{p.name}</span>
+              <span class="yr">{p.born === null && p.died === null ? <><span aria-hidden="true">?–?</span><span class="sr-only">không rõ năm sinh, năm mất</span></> : fmtLife(p.born, p.died)}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+  {links.length > 0 && (
+    <section class="detail-block">
+      <h4>Cùng lúc đó</h4>
+      <ul class="chip-list">
+        {links.map((l) => <li><EventChip event={l} /></li>)}
+      </ul>
+    </section>
+  )}
+  {nearby.length > 0 && (
+    <section class="detail-block">
+      <h4>Cùng lúc đó</h4>
+      <p class="detail-note">Gợi ý tự động theo năm, biên tập viên chưa chọn liên kết cho sự kiện này.</p>
+      <ul class="chip-list">
+        {nearby.map((l) => <li><EventChip event={l} /></li>)}
+      </ul>
+    </section>
+  )}
+  <section class="detail-block">
+    <h4>Nguồn</h4>
+    <ul class="detail-sources">
+      {e.sources.map((s) => (
+        <li><cite>{s.title}</cite>{s.note && <span class="src-note">{s.note}</span>}</li>
+      ))}
+    </ul>
+  </section>
+  <p class="detail-up"><a href={`#e=${e.id}`}>Về vị trí trên dòng thời gian</a></p>
+</article>

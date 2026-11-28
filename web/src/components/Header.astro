@@ -1,0 +1,32 @@
+---
+import Glyph from './Glyph.astro';
+export const NAV = [
+  { href: '#dong-thoi-gian', label: 'Dòng thời gian', short: 'Thời gian', icon: 'M4 3v14M4 6h9M4 10h12M4 14h7' },
+  { href: '#cung-luc-do', label: 'Cùng lúc đó', short: 'Cùng lúc', icon: 'M3 6h14M3 10h14M3 14h14M7 4v12M13 4v12' },
+  { href: '#nhan-vat', label: 'Nhân vật', short: 'Nhân vật', icon: 'M10 10a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4ZM3.8 17c.6-3.2 3-4.8 6.2-4.800s5.6 1.6 6.2 4.8' },
+  { href: '#so-do', label: 'Sơ đồ', short: 'Sơ đồ', icon: 'M3 16l4-6 3 3 3-7 4 10', desktopOnly: true },
+  { href: '#do-vui', label: 'Đố vui', short: 'Đố vui', icon: 'M7.2 7.600a2.9 2.9 0 1 1 4.3 2.500c-.9.5-1.5 1.1-1.5 2.100M10 15.400v.2' },
+  { href: '#nguon', label: 'Nguồn', short: 'Nguồn', icon: 'M5 3.500h8.500a1.5 1.5 0 0 1 1.5 1.500v11.500H6.500A1.5 1.5 0 0 1 5 15ZM5 14.500h10M8 7h4' },
+];
+const DRAFT = 'Bản nháp do AI biên soạn — chưa được chuyên gia sử học thẩm định';
+---
+<a class="skip" href="#dong-thoi-gian">Bỏ qua, tới dòng thời gian</a>
+<div class="draft-banner" id="draft-banner" role="note">
+  <p><strong>{DRAFT}.</strong> Hãy đối chiếu với nguồn trước khi dùng.</p>
+  <button type="button" class="draft-close js-only" id="draft-close" aria-label="Ẩn thông báo bản nháp trong phiên này">Đã hiểu</button>
+</div>
+<header class="topbar">
+  <a class="brand" href="#top">
+    <Glyph lane="vn" />
+    <span>Sử Việt song song</span>
+  </a>
+  <nav class="topnav" aria-label="Các phần của trang">
+    {NAV.map((n) => <a href={n.href} data-nav={n.href.slice(1)}>{n.label}</a>)}
+  </nav>
+  <button type="button" class="theme-toggle js-only" id="theme-toggle" aria-label="Giao diện: theo thiết bị. Bấm để đổi.">
+    <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <circle cx="10" cy="10" r="6.2" /><path d="M10 3.800a6.2 6.2 0 0 0 0 12.400Z" fill="currentColor" />
+    </svg>
+    <span id="theme-label">Tự động</span>
+  </button>
+</header>

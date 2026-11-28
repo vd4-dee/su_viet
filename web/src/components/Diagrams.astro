@@ -1,0 +1,54 @@
+---
+/**
+ * Khu sơ đồ. Hoạ sĩ chỉ cần thả tệp vào src/components/diagrams/:
+ *   - *.astro  (có thể `export const meta = { title, caption, order }` trong frontmatter)
+ *   - *.svg    (chèn thẳng; chú thích lấy từ <title> và <desc> của SVG)
+ * Tệp bắt đầu bằng "_" bị bỏ qua. Xem src/components/diagrams/README.md.
+ */
+interface Meta { title?: string; caption?: string; order?: number }
+interface Slot { key: string; title: string; caption: string; order: number; Comp?: any; svg?: string }
+
+const comps = import.meta.glob<{ default: any; meta?: Meta }>('./diagrams/*.astro', { eager: true });
+const svgs = import.meta.glob<string>('./diagrams/*.svg', { eager: true, query: '?raw', import: 'default' });
+
+const nameOf = (path: string) => path.split('/').pop()!.replace(/\.(astro|svg)$/, '');
+const pretty = (name: string) => name.replace(/^\d+[-_]?/, '').replace(/[-_]+/g, ' ').replace(/^./, (c) => c.toUpperCase());
+const pick = (svg: string, tag: string) => new RegExp(`<${tag}[^>]*>([^<]*)</${tag}>`).exec(svg)?.[1]?.trim() ?? '';
+
+const slots: Slot[] = [];
+for (const [path, mod] of Object.entries(comps)) {
+  const name = nameOf(path);
+  if (name.startsWith('_')) continue;
+  slots.push({ key: name, Comp: mod.default, title: mod.meta?.title ?? pretty(name), caption: mod.meta?.caption ?? '', order: mod.meta?.order ?? 100 });
+}
+for (const [path, raw] of Object.entries(svgs)) {
+  const name = nameOf(path);
+  if (name.startsWith('_')) continue;
+  slots.push({ key: name, svg: raw, title: pick(raw, 'title') || pretty(name), caption: pick(raw, 'desc'), order: 100 });
+}
+slots.sort((a, b) => a.order - b.order || a.key.localeCompare(b.key));
+---
+<section class="section" id="so-do" aria-labelledby="dia-title">
+  <div class="wrap">
+    <h2 id="dia-title">Sơ đồ</h2>
+    <p class="section-lead">Hình vẽ gốc giúp nhìn nhanh những điều khó kể bằng chữ.</p>
+    <div class="dia-grid">
+      {slots.map((s) => (
+        <figure class="dia" id={`so-do-${s.key}`}>
+          <div class="dia-art">
+            {s.Comp ? <s.Comp /> : <Fragment set:html={s.svg} />}
+          </div>
+          <figcaption><strong>{s.title}</strong>{s.caption && <span>{s.caption}</span>}</figcaption>
+        </figure>
+      ))}
+      {slots.length === 0 && (
+        <figure class="dia dia--empty">
+          <div class="dia-art" aria-hidden="true">
+            <svg viewBox="0 0 48 12" class="dia-wave"><use href="#m-wave" /></svg>
+          </div>
+          <figcaption><strong>Sơ đồ đang được vẽ</strong><span>Hoạ sĩ sẽ bổ sung sơ đồ cho giai đoạn này trong bản cập nhật tới.</span></figcaption>
+        </figure>
+      )}
+    </div>
+  </div>
+</section>

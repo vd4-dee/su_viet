@@ -1,0 +1,457 @@
+[
+  {
+    "id": "eu-1204-constantinople",
+    "lane": "eu",
+    "yearStart": 1204,
+    "yearEnd": 1204,
+    "title": "Thập tự chinh lần 4: hẹn Jerusalem, cướp Constantinople",
+    "summary": "Đoàn quân Thập tự lẽ ra đi giành lại Jerusalem lại quay sang đánh chiếm và cướp phá Constantinople, kinh đô Ki-tô giáo của đế quốc Byzantine.",
+    "detail": "Giáo hoàng Innocent III kêu gọi cuộc Thập tự chinh lần thứ tư nhằm giành lại Jerusalem. Nhưng đoàn quân không trả nổi tiền thuê tàu của Venice, nên đã đổi hướng theo lợi ích của thành phố buôn bán này và dính vào cuộc tranh ngôi ở Byzantine. Năm 1202 họ đánh thành Zara của người Ki-tô giáo, rồi tháng 4 năm 1204 phá tường thành Constantinople. Thành phố giàu nhất châu Âu khi ấy bị cướp bóc nhiều ngày; vô số thánh tích và báu vật bị mang về phương Tây, trong đó có bốn con ngựa đồng nay ở Venice. Một Đế quốc La-tinh được dựng lên và tồn tại đến năm 1261. Byzantine sau đó phục hồi nhưng không bao giờ mạnh như cũ, còn rạn nứt giữa Giáo hội Công giáo và Chính thống giáo thì hằn sâu thêm.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh",
+      "tôn giáo",
+      "chính trị"
+    ],
+    "people": [
+      "p-innocent-iii"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Geoffroi de Villehardouin, La Conquête de Constantinople",
+        "note": "Hồi ký của một chỉ huy Thập tự quân trực tiếp tham gia."
+      },
+      {
+        "title": "Niketas Choniates, Historia",
+        "note": "Lời kể của một quan chức Byzantine chứng kiến thành phố thất thủ."
+      },
+      {
+        "title": "Jonathan Phillips, The Fourth Crusade and the Sack of Constantinople (2004)",
+        "note": "Nghiên cứu tổng hợp hiện đại."
+      }
+    ],
+    "disputed": "Giới sử học còn tranh luận việc đổi hướng là do chuỗi sự cố (nợ tiền tàu, lời mời của hoàng tử Byzantine lưu vong) hay do Venice chủ ý sắp đặt từ đầu.",
+    "imageIdea": "Thập tự quân trèo từ cột buồm tàu Venice sang tường thành ven biển Constantinople, phía xa là mái vòm Hagia Sophia."
+  },
+  {
+    "id": "eu-1215-magna-carta",
+    "lane": "eu",
+    "yearStart": 1215,
+    "yearEnd": 1215,
+    "title": "Magna Carta: vua Anh cũng phải theo luật",
+    "summary": "Bị các quý tộc nổi dậy ép buộc, vua John nước Anh đóng ấn vào Đại Hiến chương, thừa nhận bằng văn bản rằng quyền lực của nhà vua có giới hạn.",
+    "detail": "Vua John thua trận ở Pháp, mất phần lớn đất đai bên kia eo biển và liên tục tăng thuế để bù chi phí chiến tranh. Tháng 6 năm 1215, tại bãi cỏ Runnymede bên sông Thames, ông buộc phải chấp thuận Magna Carta được thương lượng với giới quý tộc nổi dậy. Văn bản chủ yếu bảo vệ quyền lợi của quý tộc và Giáo hội, nhưng có những điều khoản về sau trở nên nổi tiếng: người tự do không bị bắt giam hay tước tài sản nếu không qua xét xử hợp pháp, và vua không được tự ý đặt thuế mà không có sự đồng thuận chung của vương quốc. Chỉ khoảng hai tháng sau, Giáo hoàng Innocent III tuyên bố huỷ bỏ hiến chương và nội chiến bùng nổ. Tuy vậy, văn bản được ban hành lại nhiều lần sau khi John qua đời và dần trở thành biểu tượng của nguyên tắc pháp quyền.",
+    "significance": 3,
+    "tags": [
+      "chính trị",
+      "xã hội"
+    ],
+    "people": [
+      "p-john-anh",
+      "p-innocent-iii"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Magna Carta (bản 1215)",
+        "note": "Văn bản gốc; bốn bản chép năm 1215 còn lưu giữ ở Anh."
+      },
+      {
+        "title": "J. C. Holt, Magna Carta",
+        "note": "Công trình kinh điển về bối cảnh và nội dung hiến chương."
+      },
+      {
+        "title": "David Carpenter, Magna Carta (2015)",
+        "note": "Bản dịch và bình giải hiện đại."
+      }
+    ],
+    "disputed": "Năm 1215 hiến chương là thoả thuận giữa vua và quý tộc, chưa phải tuyên ngôn dân chủ; ý nghĩa quyền con người là do các thế hệ sau diễn giải thêm. Đây cũng không phải văn bản đầu tiên ràng buộc vua Anh (đã có Hiến chương đăng quang của Henry I năm 1100).",
+    "imageIdea": "Tấm da cừu chi chít chữ La-tinh với con dấu sáp lớn, xung quanh là các nam tước mặc giáp đứng trên bãi cỏ ven sông."
+  },
+  {
+    "id": "eu-1220-kien-truc-gothic",
+    "lane": "eu",
+    "yearStart": 1220,
+    "yearEnd": 1248,
+    "title": "Thời hoàng kim của nhà thờ Gothic",
+    "summary": "Những nhà thờ vòm nhọn cao vút với tường kính màu mọc lên khắp nước Pháp rồi lan ra châu Âu, biến đá và ánh sáng thành lời ca tụng Thiên Chúa.",
+    "detail": "Kiến trúc Gothic ra đời ở vùng quanh Paris từ giữa thế kỷ 12 và đạt đỉnh cao trong thế kỷ 13. Nhờ vòm nhọn, vòm gân và các trụ chống bay đỡ lực từ bên ngoài, thợ xây có thể dựng những gian giữa rất cao và thay tường đá dày bằng những mảng kính màu khổng lồ. Nhà thờ chính toà Amiens khởi công năm 1220 với gian giữa cao hơn 42 mét. Năm 1248, vua Louis IX khánh thành Sainte-Chapelle ở Paris, nơi tường gần như chỉ còn là kính; cùng năm đó, nhà thờ Cologne ở Đức được khởi công và phải hơn sáu trăm năm sau mới hoàn tất. Mỗi công trình là dự án của cả một thành phố, huy động thợ đá, thợ kính, thợ mộc qua nhiều thế hệ, đồng thời phô bày sự giàu có của đô thị trung cổ.",
+    "significance": 2,
+    "tags": [
+      "văn hoá",
+      "tôn giáo",
+      "khoa học"
+    ],
+    "people": [],
+    "links": [],
+    "sources": [
+      {
+        "title": "Paul Frankl, Gothic Architecture (Pelican History of Art)",
+        "note": "Tổng quan chuẩn mực về kiến trúc Gothic."
+      },
+      {
+        "title": "Otto von Simson, The Gothic Cathedral",
+        "note": "Phân tích ý nghĩa ánh sáng và tỉ lệ trong nhà thờ Gothic."
+      }
+    ],
+    "disputed": null,
+    "imageIdea": "Mặt cắt một nhà thờ Gothic cho thấy vòm nhọn, trụ chống bay và ánh sáng nhiều màu xuyên qua cửa kính."
+  },
+  {
+    "id": "eu-1241-mong-co-dong-au",
+    "lane": "eu",
+    "yearStart": 1241,
+    "yearEnd": 1242,
+    "title": "Vó ngựa Mông Cổ tràn vào Đông Âu",
+    "summary": "Chỉ trong vài ngày tháng 4 năm 1241, quân Mông Cổ đánh tan quân Ba Lan ở Legnica và quân Hungary ở Mohi, khiến cả châu Âu Ki-tô giáo kinh hoàng.",
+    "detail": "Sau khi chinh phục các công quốc Rus và phá Kiev năm 1240, đạo quân Mông Cổ do Bạt Đô (Batu) chỉ huy cùng lão tướng Tốc Bất Đài (Subutai) chia nhiều mũi tiến sang phía tây. Ngày 9 tháng 4 năm 1241, một cánh quân đánh bại liên quân Ba Lan và các đồng minh ở Legnica; công tước Henry II xứ Silesia tử trận. Hai ngày sau, cánh quân chính nghiền nát quân của vua Béla IV bên sông Sajó, trong trận Mohi. Hungary bị tàn phá nặng nề suốt một năm. Đầu năm 1242, quân Mông Cổ bất ngờ rút về phía đông và không bao giờ quay lại đánh Trung Âu với quy mô như thế. Chỉ mười sáu năm sau, năm 1258, chính đế quốc ấy đưa quân vào Đại Việt lần thứ nhất.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh",
+      "chính trị"
+    ],
+    "people": [],
+    "links": [
+      "vn-1258-khang-chien-lan-nhat",
+      "cn-1206-thanh-cat-tu-han",
+      "cn-1234-mong-co-diet-kim"
+    ],
+    "sources": [
+      {
+        "title": "Giovanni da Pian del Carpine, Ystoria Mongalorum",
+        "note": "Tường trình của sứ giả Giáo hoàng đến triều đình Mông Cổ năm 1245–1247."
+      },
+      {
+        "title": "Rogerius, Carmen Miserabile",
+        "note": "Lời kể của một giáo sĩ sống sót qua cuộc xâm lược Hungary."
+      },
+      {
+        "title": "Peter Jackson, The Mongols and the West, 1221–1410 (2005)",
+        "note": "Nghiên cứu hiện đại về quan hệ Mông Cổ – châu Âu."
+      }
+    ],
+    "disputed": "Lý do rút quân còn tranh cãi: tin Đại hãn Oa Khoát Đài (Ögedei) qua đời, thiếu đồng cỏ và thời tiết ẩm lầy, hay mục tiêu vốn chỉ là trừng phạt. Quân số và thương vong trong sử cũ thường bị phóng đại.",
+    "imageIdea": "Kỵ binh Mông Cổ bắn cung trên lưng ngựa áp sát hàng kỵ sĩ giáp nặng châu Âu trên đồng bằng mù sương."
+  },
+  {
+    "id": "eu-1265-dai-hoc-thomas-aquinas",
+    "lane": "eu",
+    "yearStart": 1265,
+    "yearEnd": 1274,
+    "title": "Đại học trung cổ và Thomas Aquinas",
+    "summary": "Giữa lúc các đại học Paris, Bologna, Oxford thành trung tâm tri thức, tu sĩ Thomas Aquinas viết Tổng luận Thần học, tìm cách dung hoà đức tin với lý trí.",
+    "detail": "Từ khoảng năm 1200, thầy và trò ở Bologna, Paris, Oxford tự tổ chức thành những hội đoàn có quy chế riêng, được vua và Giáo hoàng công nhận: đó là các đại học đầu tiên của châu Âu. Sinh viên học bảy môn khai phóng rồi mới lên luật, y khoa hay thần học, và tranh biện công khai là cách học chính. Cùng lúc đó, tác phẩm của Aristotle được dịch sang tiếng La-tinh từ tiếng Hy Lạp và tiếng Ả Rập, gây chấn động giới học giả. Thomas Aquinas, tu sĩ dòng Đa Minh người Ý từng dạy ở Paris, dành những năm 1265–1273 viết Summa Theologiae. Ông lập luận rằng lý trí và đức tin không mâu thuẫn mà bổ sung cho nhau. Bộ sách còn dang dở khi ông mất năm 1274, nhưng trở thành nền tảng của triết học kinh viện.",
+    "significance": 2,
+    "tags": [
+      "khoa học",
+      "tôn giáo",
+      "văn hoá"
+    ],
+    "people": [
+      "p-thomas-aquinas"
+    ],
+    "links": [
+      "vn-1232-khoa-cu-va-the-che"
+    ],
+    "sources": [
+      {
+        "title": "Thomas Aquinas, Summa Theologiae",
+        "note": "Tác phẩm chính, viết khoảng 1265–1273."
+      },
+      {
+        "title": "Hastings Rashdall, The Universities of Europe in the Middle Ages",
+        "note": "Công trình kinh điển về lịch sử đại học trung cổ."
+      },
+      {
+        "title": "Jean-Pierre Torrell, Saint Thomas Aquinas: The Person and His Work",
+        "note": "Tiểu sử học thuật chuẩn mực."
+      }
+    ],
+    "disputed": "Các đại học hình thành dần dần nên không có ngày thành lập chính xác; mốc 1088 của Bologna là niên đại truyền thống. Năm sinh của Aquinas thường ghi 1224 hoặc 1225.",
+    "imageIdea": "Lớp học trung cổ: thầy mặc áo chùng đọc sách trên bục, sinh viên ngồi ghế gỗ ghi chép và giơ tay tranh luận."
+  },
+  {
+    "id": "eu-1271-marco-polo",
+    "lane": "eu",
+    "yearStart": 1271,
+    "yearEnd": 1295,
+    "title": "Marco Polo lên đường sang phương Đông",
+    "summary": "Chàng trai Venice theo cha và chú vượt Con đường Tơ lụa đến triều đình Hốt Tất Liệt, hơn hai mươi năm sau mới trở về và kể lại trong một cuốn sách lừng danh.",
+    "detail": "Năm 1271, Marco Polo khi ấy khoảng mười bảy tuổi rời Venice cùng cha là Niccolò và chú là Maffeo, những thương nhân từng đến đất Mông Cổ. Họ đi đường bộ qua Ba Tư và Trung Á, tới triều đình của Hốt Tất Liệt khoảng năm 1275. Theo lời Marco, ông phục vụ Đại hãn nhiều năm và đi qua nhiều vùng của Trung Hoa. Gia đình Polo trở về bằng đường biển qua Đông Nam Á và Ấn Độ Dương, về tới Venice năm 1295; sách của ông có nhắc đến cả vương quốc Champa. Ít lâu sau, Marco bị người Genoa bắt trong chiến tranh và đọc cho bạn tù Rustichello xứ Pisa chép lại câu chuyện. Cuốn sách lan truyền khắp châu Âu, nuôi giấc mơ về phương Đông giàu có suốt nhiều thế kỷ; Christopher Columbus cũng có một bản và ghi chú bên lề.",
+    "significance": 2,
+    "tags": [
+      "ngoại giao",
+      "kinh tế",
+      "văn hoá"
+    ],
+    "people": [
+      "p-marco-polo"
+    ],
+    "links": [
+      "cn-1275-marco-polo-o-trieu-nguyen"
+    ],
+    "sources": [
+      {
+        "title": "Marco Polo & Rustichello da Pisa, Le Devisement du monde (Il Milione)",
+        "note": "Sách du ký, soạn khoảng năm 1298."
+      },
+      {
+        "title": "Hans Ulrich Vogel, Marco Polo Was in China (2013)",
+        "note": "Đối chiếu số liệu về tiền tệ, muối trong sách với sử liệu Trung Hoa."
+      },
+      {
+        "title": "Frances Wood, Did Marco Polo Go to China? (1995)",
+        "note": "Tác phẩm nêu nghi vấn, nay ít được ủng hộ."
+      }
+    ],
+    "disputed": "Có học giả từng nghi ngờ ông chưa hề tới Trung Hoa; đa số ngày nay cho rằng ông có đến, nhưng vai trò của ông ở triều Nguyên có thể bị thổi phồng. Nơi và năm ông bị bắt cũng chưa chắc chắn.",
+    "imageIdea": "Đoàn lạc đà của ba người Venice băng qua sa mạc, phía chân trời hiện lên mái cung điện của Đại hãn."
+  },
+  {
+    "id": "eu-1291-mat-acre",
+    "lane": "eu",
+    "yearStart": 1291,
+    "yearEnd": 1291,
+    "title": "Acre thất thủ, kết thúc các nước Thập tự",
+    "summary": "Quân Mamluk Ai Cập công phá Acre, thành luỹ lớn cuối cùng của Thập tự quân ở Đất Thánh, khép lại gần hai trăm năm hiện diện của người La-tinh tại đây.",
+    "detail": "Từ năm 1191, cảng Acre là thủ đô trên thực tế của Vương quốc Jerusalem; sau khi thành Jerusalem mất hẳn năm 1244, vương quốc chỉ còn một dải đất ven biển. Vương triều Mamluk ở Ai Cập, lực lượng từng chặn đứng quân Mông Cổ tại Ain Jalut năm 1260, lần lượt hạ từng pháo đài của Thập tự quân. Mùa xuân năm 1291, sultan al-Ashraf Khalil đem đại quân cùng nhiều máy bắn đá đến vây Acre. Ngày 18 tháng 5 tường thành bị chọc thủng; khu thành của các hiệp sĩ Đền Thánh cầm cự thêm khoảng mười ngày rồi sụp đổ. Những cứ điểm ven biển còn lại bị bỏ trong vài tháng sau đó. Hiệp sĩ Đền Thánh và Cứu Tế rút về đảo Síp. Giấc mơ Thập tự chinh vẫn được nhắc tới ở châu Âu, nhưng không đạo quân nào giành lại được Đất Thánh nữa.",
+    "significance": 2,
+    "tags": [
+      "chiến tranh",
+      "tôn giáo"
+    ],
+    "people": [],
+    "links": [],
+    "sources": [
+      {
+        "title": "Gestes des Chiprois (phần của 'Hiệp sĩ Đền Thánh xứ Tyre')",
+        "note": "Biên niên của một nhân chứng trong cuộc vây hãm."
+      },
+      {
+        "title": "Steven Runciman, A History of the Crusades, tập 3",
+        "note": "Bộ thông sử kinh điển về các cuộc Thập tự chinh."
+      }
+    ],
+    "disputed": "Quân số hai bên trong các biên niên sử chênh lệch nhau rất lớn và không đáng tin cậy.",
+    "imageIdea": "Tường thành ven biển bốc khói, thuyền chở người tị nạn rời cảng, máy bắn đá của quân Mamluk ở tiền cảnh."
+  },
+  {
+    "id": "eu-1305-giotto-scrovegni",
+    "lane": "eu",
+    "yearStart": 1305,
+    "yearEnd": 1305,
+    "title": "Giotto: khi nhân vật trong tranh biết khóc",
+    "summary": "Ở Padua, hoạ sĩ Giotto phủ kín một nhà nguyện nhỏ bằng những bức bích hoạ có nhân vật biết khóc, biết ôm nhau như người thật, mở đường cho hội hoạ Phục hưng.",
+    "detail": "Khoảng năm 1305, Giotto di Bondone hoàn thành loạt bích hoạ trong nhà nguyện do nhà tài phiệt Enrico Scrovegni xây ở Padua, miền bắc nước Ý. Trên nền trời xanh thẫm, ông kể lại cuộc đời Đức Mẹ và Chúa Giê-su qua gần bốn chục cảnh. Khác với lối vẽ phẳng và trang nghiêm theo truyền thống Byzantine, nhân vật của Giotto có khối, có trọng lượng, đứng trong không gian có chiều sâu và bộc lộ cảm xúc rõ rệt: các thiên thần quằn quại than khóc, người mẹ áp mặt vào con. Người đương thời đã nhận ra sự mới mẻ ấy; Dante nhắc tên ông trong Thần khúc như hoạ sĩ nổi tiếng nhất thời đó. Về sau, các hoạ sĩ Phục hưng coi Giotto là người mở đầu cho nghệ thuật quan sát thiên nhiên và con người.",
+    "significance": 2,
+    "tags": [
+      "văn hoá",
+      "tôn giáo"
+    ],
+    "people": [
+      "p-giotto"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Giorgio Vasari, Le Vite (Cuộc đời các hoạ sĩ, điêu khắc gia và kiến trúc sư)",
+        "note": "Thế kỷ 16; coi Giotto là người khởi đầu nền hội hoạ mới, nhiều giai thoại cần đọc thận trọng."
+      },
+      {
+        "title": "Dante Alighieri, Thần khúc, Luyện ngục khúc XI",
+        "note": "Nhắc đến danh tiếng của Giotto lúc sinh thời."
+      }
+    ],
+    "disputed": "Niên đại bích hoạ thường được ghi khoảng 1303–1305. Năm sinh của Giotto không chắc chắn (khoảng 1267 hoặc 1276).",
+    "imageIdea": "Bên trong nhà nguyện trần xanh điểm sao vàng, hoạ sĩ đứng trên giàn giáo vẽ lên lớp vữa còn ướt."
+  },
+  {
+    "id": "eu-1308-dante-than-khuc",
+    "lane": "eu",
+    "yearStart": 1308,
+    "yearEnd": 1321,
+    "title": "Dante viết Thần khúc bằng tiếng nói thường ngày",
+    "summary": "Bị trục xuất khỏi quê hương Florence, Dante viết trường ca về chuyến đi qua Địa ngục, Luyện ngục và Thiên đường bằng tiếng nói thường ngày thay vì tiếng La-tinh.",
+    "detail": "Dante Alighieri từng giữ chức vụ trong chính quyền Florence, rồi bị phe đối địch kết án vắng mặt và trục xuất năm 1302. Suốt phần đời còn lại ông sống lưu vong qua nhiều thành phố Ý. Trong những năm ấy ông sáng tác Thần khúc, trường ca hơn mười bốn nghìn câu thơ kể chuyến du hành tưởng tượng của chính mình: nhà thơ La Mã Virgil dẫn ông qua Địa ngục và Luyện ngục, còn nàng Beatrice đưa ông lên Thiên đường. Dọc đường ông gặp đủ loại người, từ giáo hoàng, vua chúa đến hàng xóm cũ, và phán xét họ không nể nang. Dante chọn viết bằng tiếng vùng Toscana thay cho tiếng La-tinh của giới học giả, góp phần biến thứ tiếng này thành nền tảng của tiếng Ý văn học. Ông hoàn thành tác phẩm không lâu trước khi mất ở Ravenna năm 1321.",
+    "significance": 2,
+    "tags": [
+      "văn hoá",
+      "tôn giáo"
+    ],
+    "people": [
+      "p-dante"
+    ],
+    "links": [
+      "vn-1282-han-thuyen-chu-nom"
+    ],
+    "sources": [
+      {
+        "title": "Dante Alighieri, La Divina Commedia (Thần khúc)",
+        "note": "Tác phẩm gốc."
+      },
+      {
+        "title": "Giovanni Boccaccio, Trattatello in laude di Dante",
+        "note": "Tiểu sử Dante sớm nhất, viết giữa thế kỷ 14."
+      },
+      {
+        "title": "Marco Santagata, Dante: The Story of His Life",
+        "note": "Tiểu sử học thuật hiện đại."
+      }
+    ],
+    "disputed": "Không rõ chính xác Dante bắt đầu viết khi nào; phần lớn học giả đặt vào khoảng 1304–1308.",
+    "imageIdea": "Dante áo đỏ đội vòng nguyệt quế đứng cùng Virgil trước cổng Địa ngục, phía sau là ngọn núi Luyện ngục xoắn ốc."
+  },
+  {
+    "id": "eu-1309-giao-hoang-avignon",
+    "lane": "eu",
+    "yearStart": 1309,
+    "yearEnd": 1377,
+    "title": "Giáo hoàng dời về Avignon",
+    "summary": "Gần bảy mươi năm, các giáo hoàng không ở Rome mà đóng tại Avignon bên sông Rhône, dưới cái bóng của vua Pháp.",
+    "detail": "Đầu thế kỷ 14, Giáo hoàng Boniface VIII đối đầu gay gắt với vua Pháp Philippe IV về quyền đánh thuế giáo sĩ và quyền tối thượng của Giáo hội; năm 1303 ông bị người của nhà vua bắt giữ ở Anagni và qua đời ít lâu sau. Năm 1305, một tổng giám mục người Pháp được bầu làm Giáo hoàng Clement V. Rome khi ấy hỗn loạn vì các dòng họ quý tộc tranh giành, nên năm 1309 ông đặt triều đình tại Avignon. Bảy đời giáo hoàng liên tiếp kể từ ông, đều là người Pháp, đóng ở đây và xây nên Cung điện Giáo hoàng đồ sộ. Bộ máy tài chính của Giáo hội được tổ chức chặt chẽ hơn, nhưng uy tín tinh thần giảm sút; Petrarch gọi thời kỳ này là cuộc lưu đày Babylon. Năm 1377, Giáo hoàng Gregory XI đưa triều đình trở lại Rome.",
+    "significance": 2,
+    "tags": [
+      "tôn giáo",
+      "chính trị"
+    ],
+    "people": [
+      "p-petrarch"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Guillaume Mollat, The Popes at Avignon, 1305–1378",
+        "note": "Công trình kinh điển về giai đoạn Avignon."
+      },
+      {
+        "title": "Joëlle Rollo-Koster, Avignon and Its Papacy, 1309–1417 (2015)",
+        "note": "Tổng quan hiện đại."
+      }
+    ],
+    "disputed": "Mức độ lệ thuộc vua Pháp của các giáo hoàng Avignon còn được tranh luận; hình ảnh một triều đình sa đoạ phần nhiều đến từ những người chỉ trích đương thời như Petrarch. Avignon khi ấy chưa thuộc vương quốc Pháp; Urban V từng về Rome năm 1367–1370 rồi quay lại.",
+    "imageIdea": "Cung điện Giáo hoàng bằng đá trắng sừng sững bên cây cầu Avignon bắc qua sông Rhône."
+  },
+  {
+    "id": "eu-1337-chien-tranh-tram-nam",
+    "lane": "eu",
+    "yearStart": 1337,
+    "yearEnd": 1400,
+    "title": "Chiến tranh Trăm năm bùng nổ",
+    "summary": "Tranh chấp đất đai và ngai vàng nước Pháp đẩy hai vương quốc Anh và Pháp vào chuỗi chiến tranh kéo dài hơn một thế kỷ.",
+    "detail": "Vua Anh khi ấy vẫn giữ vùng Guyenne ở tây nam nước Pháp với tư cách chư hầu của vua Pháp, một quan hệ đầy căng thẳng. Khi dòng chính nhà Capet tuyệt tự năm 1328, Edward III của Anh, cháu ngoại vua Philippe IV, cho rằng mình có quyền thừa kế, nhưng giới quý tộc Pháp chọn Philippe VI nhà Valois. Năm 1337, Philippe VI tuyên bố tịch thu Guyenne và chiến tranh bắt đầu. Quân Anh ít hơn nhưng thắng lớn nhờ cung thủ dùng cung dài: ở Crécy năm 1346 và ở Poitiers năm 1356, nơi vua Pháp Jean II bị bắt làm tù binh. Chiến tranh diễn ra từng đợt, xen kẽ hoà ước, dịch hạch và nổi dậy của nông dân, và chỉ kết thúc năm 1453. Nó làm lung lay vị thế của kỵ sĩ giáp nặng và hun đúc ý thức dân tộc ở cả hai nước.",
+    "significance": 3,
+    "tags": [
+      "chiến tranh",
+      "chính trị"
+    ],
+    "people": [
+      "p-edward-iii"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Jean Froissart, Chroniques",
+        "note": "Biên niên sử đương thời nổi tiếng nhất về giai đoạn đầu cuộc chiến."
+      },
+      {
+        "title": "Jonathan Sumption, The Hundred Years War",
+        "note": "Bộ sử nhiều tập, chi tiết nhất hiện nay."
+      }
+    ],
+    "disputed": "Tên gọi Chiến tranh Trăm năm do các sử gia thế kỷ 19 đặt; thực tế là nhiều cuộc chiến nối nhau trong 116 năm (1337–1453; mốc 1400 ở đây chỉ là giới hạn của trang). Quân số ở Crécy và Poitiers trong biên niên sử không thống nhất.",
+    "imageIdea": "Hàng cung thủ Anh giương cung dài sau hàng cọc nhọn, phía trước là kỵ sĩ Pháp giáp sắt đang xông lên sườn đồi."
+  },
+  {
+    "id": "eu-1341-petrarch-phuc-hung",
+    "lane": "eu",
+    "yearStart": 1341,
+    "yearEnd": 1341,
+    "title": "Petrarch và buổi đầu chủ nghĩa nhân văn",
+    "summary": "Nhà thơ Petrarch được đội vòng nguyệt quế ở Rome theo nghi thức cổ đại, biểu tượng cho phong trào tìm lại văn chương cổ điển La Mã, mầm mống của Phục hưng.",
+    "detail": "Francesco Petrarca, thường gọi là Petrarch, lớn lên gần Avignon và say mê các tác giả La Mã cổ đại. Ngày lễ Phục sinh năm 1341, ông được trao vòng nguyệt quế thi nhân trên đồi Capitol ở Rome, một nghi lễ phỏng theo thời cổ. Ông lùng tìm bản chép tay bị lãng quên trong các thư viện tu viện, và năm 1345 phát hiện ở Verona tập thư riêng của Cicero. Petrarch tin rằng việc đọc văn chương cổ điển giúp con người sống tốt hơn; cách nghĩ ấy về sau được gọi là chủ nghĩa nhân văn. Ông cũng viết thơ tình bằng tiếng Ý dành cho nàng Laura, tạo nên khuôn mẫu sonnet được bắt chước khắp châu Âu. Bạn ông là Boccaccio cùng các thế hệ học giả Florence tiếp nối công việc này, chuẩn bị cho thời Phục hưng rực rỡ ở thế kỷ 15.",
+    "significance": 2,
+    "tags": [
+      "văn hoá"
+    ],
+    "people": [
+      "p-petrarch"
+    ],
+    "links": [],
+    "sources": [
+      {
+        "title": "Petrarch, Epistolae familiares (Thư gửi bạn hữu)",
+        "note": "Thư từ của chính Petrarch, kể cả thư ông viết cho Cicero."
+      },
+      {
+        "title": "Ernest Hatch Wilkins, Life of Petrarch (1961)",
+        "note": "Tiểu sử học thuật chuẩn."
+      }
+    ],
+    "disputed": "Phục hưng không có ngày bắt đầu rõ ràng; coi Petrarch là người mở đầu là một quy ước của sử học, và nhiều sử gia nhấn mạnh tính liên tục với thời trung cổ.",
+    "imageIdea": "Nhà thơ áo choàng đỏ quỳ nhận vòng nguyệt quế giữa những tàn tích La Mã cổ."
+  },
+  {
+    "id": "eu-1347-cai-chet-den",
+    "lane": "eu",
+    "yearStart": 1347,
+    "yearEnd": 1351,
+    "title": "Cái Chết Đen quét qua châu Âu",
+    "summary": "Dịch hạch theo tàu buôn từ Biển Đen vào châu Âu. Chỉ trong khoảng bốn năm, nó cướp đi sinh mạng của một phần rất lớn dân số và làm đảo lộn cả xã hội.",
+    "detail": "Mùa thu năm 1347, những con tàu từ Biển Đen cập cảng Messina ở Sicilia, mang theo bệnh dịch hạch do vi khuẩn Yersinia pestis gây ra. Bệnh lan theo các tuyến buôn bán: năm 1348 tới Ý, Pháp, Tây Ban Nha, Anh; khoảng 1349–1352 lan tới Bắc Âu và nước Nga. Người bệnh nổi hạch sưng đen, sốt cao và thường chết sau vài ngày. Y học đương thời bất lực; nhiều người cho là Chúa trừng phạt, có nơi dân chúng đổ tội cho người Do Thái và tàn sát họ. Khi dịch lắng xuống, làng mạc bỏ hoang, nhân công khan hiếm khiến tiền công tăng, nông dân có thế mặc cả hơn với lãnh chúa. Chế độ nông nô ở Tây Âu suy yếu dần. Dịch còn quay lại nhiều đợt trong các thế kỷ sau.",
+    "significance": 3,
+    "tags": [
+      "xã hội",
+      "kinh tế",
+      "khoa học"
+    ],
+    "people": [],
+    "links": [
+      "cn-1338-dich-hach-lan-rong"
+    ],
+    "sources": [
+      {
+        "title": "Giovanni Boccaccio, Decameron (phần mở đầu)",
+        "note": "Mô tả đương thời về dịch hạch ở Florence năm 1348."
+      },
+      {
+        "title": "Ole J. Benedictow, The Black Death 1346–1353: The Complete History",
+        "note": "Tổng hợp số liệu tử vong theo vùng."
+      },
+      {
+        "title": "Gabriele de' Mussi, Historia de Morbo",
+        "note": "Nguồn kể chuyện dịch bùng phát trong cuộc vây thành Caffa."
+      }
+    ],
+    "disputed": "Tỉ lệ tử vong không thể biết chính xác: ước tính phổ biến là khoảng một phần ba đến một nửa dân số châu Âu, có nghiên cứu đưa ra con số cao hơn. Nơi phát sinh ban đầu ở Trung Á vẫn đang được nghiên cứu.",
+    "imageIdea": "Phố trung cổ vắng lặng, cửa nhà đóng kín, một chiếc xe chở quan tài lăn qua dưới tháp chuông nhà thờ."
+  },
+  {
+    "id": "eu-1378-dai-ly-giao",
+    "lane": "eu",
+    "yearStart": 1378,
+    "yearEnd": 1400,
+    "title": "Đại ly giáo: hai giáo hoàng cùng một lúc",
+    "summary": "Vừa về lại Rome, Giáo hội phương Tây đã xẻ đôi: một giáo hoàng ở Rome, một ở Avignon, mỗi người được một nửa châu Âu công nhận.",
+    "detail": "Giáo hoàng Gregory XI mất năm 1378, chỉ một năm sau khi rời Avignon về Rome. Giữa tiếng dân Rome la ó đòi một giáo hoàng người Ý, các hồng y bầu ra Urban VI. Tính khí gay gắt của ông nhanh chóng khiến phần lớn hồng y, đa số người Pháp, bỏ đi; họ tuyên bố cuộc bầu trước bị cưỡng ép và bầu Clement VII, người sau đó quay về Avignon. Châu Âu chia phe theo chính trị: Pháp, Scotland, Castile theo Avignon; Anh, phần lớn nước Đức và miền bắc Ý theo Rome. Năm 1409, một công đồng ở Pisa định giải quyết nhưng lại bầu thêm người thứ ba. Chỉ đến Công đồng Constance, với việc bầu Martin V năm 1417, sự chia rẽ mới chấm dứt. Uy tín của ngôi giáo hoàng bị tổn hại lâu dài, mở đường cho những đòi hỏi cải cách về sau.",
+    "significance": 2,
+    "tags": [
+      "tôn giáo",
+      "chính trị"
+    ],
+    "people": [],
+    "links": [],
+    "sources": [
+      {
+        "title": "Walter Ullmann, The Origins of the Great Schism",
+        "note": "Phân tích cuộc bầu cử năm 1378."
+      },
+      {
+        "title": "Joëlle Rollo-Koster, Avignon and Its Papacy, 1309–1417 (2015)",
+        "note": "Bao quát cả giai đoạn Avignon và ly giáo."
+      }
+    ],
+    "disputed": "Cuộc bầu Urban VI có hợp lệ hay bị ép buộc là điều người đương thời tranh cãi kịch liệt; Giáo hội Công giáo về sau coi dòng Rome là chính thống. Ly giáo kéo dài đến năm 1417; mốc 1400 ở đây chỉ là giới hạn của trang.",
+    "imageIdea": "Hai chiếc ngai giáo hoàng đối diện nhau, giữa là tấm bản đồ châu Âu bị tô hai màu."
+  }
+]

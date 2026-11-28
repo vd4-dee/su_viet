@@ -1,0 +1,51 @@
+---
+// Tệp gộp theo độ đậm của Fontsource có sẵn unicode-range cho từng subset (vietnamese, latin, latin-ext…),
+// nên trình duyệt chỉ tải subset cần dùng. Đừng import tệp theo subset (vd. vietnamese-800.css): chúng
+// không có unicode-range và làm dấu tiếng Việt bị tách rời.
+import '@fontsource/be-vietnam-pro/400.css';
+import '@fontsource/be-vietnam-pro/500.css';
+import '@fontsource/be-vietnam-pro/600.css';
+import '@fontsource/bricolage-grotesque/700.css';
+import '@fontsource/bricolage-grotesque/800.css';
+import '@fontsource/jetbrains-mono/500.css';
+import '../styles/global.css';
+import GlyphSprite from '../components/GlyphSprite.astro';
+
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+const favicon = `data:image/svg+xml,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#141A2B"/><path d="M16 5.500C9 6 5.5 10.5 6.2 15c.9 5 6.6 5.6 9.8 12.500C19.2 20.6 24.9 20 25.8 15 26.5 10.5 23 6 16 5.500Z" fill="none" stroke="#FF7A6B" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 10v10" stroke="#3FD4B8" stroke-width="2.2" stroke-linecap="round"/></svg>',
+)}`;
+---
+<!doctype html>
+<html lang="vi" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#F5F2E8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="vi_VN" />
+    <link rel="icon" type="image/svg+xml" href={favicon} />
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        d.classList.remove('no-js');
+        d.classList.add('js');
+        try {
+          var t = localStorage.getItem('svss-theme');
+          if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+          if (sessionStorage.getItem('svss-draft-ok') === '1') d.classList.add('draft-ok');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <GlyphSprite />
+    <slot />
+  </body>
+</html>

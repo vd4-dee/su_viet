@@ -1,0 +1,54 @@
+{
+  "title": "Thời Trần và thế giới (1200–1400)",
+  "tagline": "Khi Đại Việt ba lần chặn vó ngựa Mông – Nguyên, phần còn lại của thế giới đang làm gì?",
+  "intro": "Nhà Trần trị vì 175 năm, từ cuộc đổi ngôi không qua chiến trận năm 1225 đến khi Hồ Quý Ly lên thay năm 1400. Giữa hai mốc ấy là ba lần kháng chiến chống Mông – Nguyên, Thiền phái Trúc Lâm, thơ phú chữ Nôm, rồi khủng hoảng và cải cách. Đại Việt không đứng một mình. Cùng lúc, đế quốc Mông Cổ nối liền Á – Âu, Champa khi là đồng minh, khi là đối thủ, người Thái lập Sukhothai rồi Ayutthaya, châu Âu trải qua Cái Chết Đen, còn ở châu Mỹ người Mexica dựng Tenochtitlan. Kéo dòng thời gian để xem năm làn lịch sử chạy song song, và chỗ nào chúng chạm vào nhau.",
+  "keyNumbers": [
+    {
+      "value": "175 năm",
+      "label": "nhà Trần trị vì (1225–1400)"
+    },
+    {
+      "value": "3 lần",
+      "label": "kháng chiến chống Mông – Nguyên: 1258, 1285, 1287–1288"
+    },
+    {
+      "value": "30 quyển",
+      "label": "Đại Việt sử ký của Lê Văn Hưu, hoàn thành năm 1272"
+    },
+    {
+      "value": "2 châu",
+      "label": "Ô và Lý về Đại Việt sau đám cưới Huyền Trân năm 1306"
+    },
+    {
+      "value": "77",
+      "label": "mốc sự kiện trên 5 làn lịch sử"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "vn",
+      "name": "Đại Việt",
+      "blurb": "Từ đổi ngôi 1225 đến nhà Hồ 1400: ba lần thắng Mông – Nguyên, Trúc Lâm, chữ Nôm và cuộc khủng hoảng cuối triều."
+    },
+    {
+      "id": "cn",
+      "name": "Trung Quốc & đế quốc Mông Cổ",
+      "blurb": "Từ Thành Cát Tư Hãn đến nhà Nguyên rồi nhà Minh: người láng giềng khổng lồ ở phía bắc Đại Việt."
+    },
+    {
+      "id": "sea",
+      "name": "Đông Nam Á",
+      "blurb": "Champa, Angkor, Xiêm, Pagan, Majapahit: những láng giềng khi là đồng minh, khi là đối thủ của Đại Việt."
+    },
+    {
+      "id": "eu",
+      "name": "Châu Âu",
+      "blurb": "Magna Carta, nhà thờ Gothic, Marco Polo, Cái Chết Đen và những mầm đầu tiên của Phục hưng."
+    },
+    {
+      "id": "am",
+      "name": "Châu Mỹ",
+      "blurb": "Cahokia, Mesa Verde, Mayapán, Cusco, Tenochtitlan: một thế giới gần như tách biệt với lục địa Á – Âu."
+    }
+  ]
+}

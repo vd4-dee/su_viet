@@ -1,0 +1,53 @@
+---
+import EventChip from './EventChip.astro';
+import { loadPeriod, type TimelineEvent } from '../lib/data';
+import { LANE_META } from '../lib/lanes';
+const data = loadPeriod();
+const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[.,;:()"“”]/g, '').replace(/\s+/g, ' ').trim();
+const works = new Map<string, { title: string; events: TimelineEvent[] }>();
+for (const e of data.events) {
+  for (const s of e.sources) {
+    const k = norm(s.title);
+    const w = works.get(k) ?? { title: s.title, events: [] };
+    if (!w.events.includes(e)) w.events.push(e);
+    works.set(k, w);
+  }
+}
+const list = [...works.values()].sort((a, b) => b.events.length - a.events.length || a.title.localeCompare(b.title, 'vi'));
+const fixtureFiles = Object.entries(data.origins).filter(([, o]) => o === 'fixture').map(([f]) => f);
+---
+<section class="section" id="nguon" aria-labelledby="src-title">
+  <div class="wrap">
+    <h2 id="src-title">Nguồn và giới thiệu</h2>
+    <div class="notice" role="note">
+      <p><strong>Bản nháp do AI biên soạn — chưa được chuyên gia sử học thẩm định.</strong></p>
+      <p>Mọi đoạn văn trên trang này do AI viết dựa trên các sách và sử liệu liệt kê bên dưới, và chưa có nhà sử học nào kiểm tra. Năm tháng, con số và cách diễn giải có thể sai. Những chỗ giới nghiên cứu còn bất đồng được gắn nhãn “Còn tranh luận”.</p>
+      {fixtureFiles.length > 0 && (
+        <p class="notice-fixture">Một phần trang đang hiển thị dữ liệu mẫu của nhóm lập trình vì nội dung chính thức chưa có: {data.fixtureLanes.length > 0 && <>làn {data.fixtureLanes.map((l) => LANE_META[l].name).join(', ')}; </>}{fixtureFiles.filter((f) => !f.startsWith('events.') && !f.startsWith('people.')).map((f) => ({ 'synchronic.json': 'mục Cùng lúc đó', 'quiz.json': 'mục Đố vui', 'overview.json': 'phần mở đầu' }[f] ?? f)).join(', ')}.</p>
+      )}
+    </div>
+    <div class="about-cols">
+      <div class="about">
+        <h3>Trang này là gì</h3>
+        <p>“Sử Việt song song” đặt lịch sử Việt Nam cạnh lịch sử các vùng khác trên cùng một trục thời gian, để thấy điều gì xảy ra cùng lúc. Bản thử nghiệm này mới có một giai đoạn: nhà Trần, 1225–1400, với {data.events.length} sự kiện và {data.people.length} nhân vật.</p>
+        <p>Hình minh hoạ đều là hình vẽ gốc, không dùng ảnh chụp.</p>
+      </div>
+      <div class="works">
+        <h3>Sách và sử liệu được dẫn</h3>
+        <p class="works-lead">{list.length} tài liệu, xếp theo số sự kiện dẫn tới. Bấm vào tên để xem các sự kiện.</p>
+        <ul class="work-list">
+          {list.map((w) => (
+            <li>
+              <details class="work">
+                <summary><cite>{w.title}</cite><span class="work-n yr">{w.events.length}</span><span class="sr-only"> sự kiện</span></summary>
+                <ul class="chip-list">
+                  {w.events.map((e) => <li><EventChip event={e} /></li>)}
+                </ul>
+              </details>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

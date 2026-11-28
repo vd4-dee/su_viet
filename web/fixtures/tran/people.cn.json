@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p-thanh-cat-tu-han",
+    "lane": "cn",
+    "name": "Thành Cát Tư Hãn",
+    "born": 1162,
+    "died": 1227,
+    "role": "Người lập đế quốc Mông Cổ",
+    "oneLiner": "Thống nhất các bộ lạc thảo nguyên và mở đầu những cuộc chinh phục lớn nhất lịch sử."
+  },
+  {
+    "id": "p-hot-tat-liet",
+    "lane": "cn",
+    "name": "Hốt Tất Liệt",
+    "born": 1215,
+    "died": 1294,
+    "role": "Đại hãn Mông Cổ, hoàng đế sáng lập nhà Nguyên",
+    "oneLiner": "Cháu nội Thành Cát Tư Hãn, chinh phục Nam Tống nhưng ba lần thất bại trước Đại Việt."
+  },
+  {
+    "id": "p-chu-nguyen-chuong",
+    "lane": "cn",
+    "name": "Chu Nguyên Chương",
+    "born": 1328,
+    "died": 1398,
+    "role": "Hoàng đế sáng lập nhà Minh",
+    "oneLiner": "Từ một chú tiểu mồ côi trở thành hoàng đế Hồng Vũ, người đuổi triều Nguyên về thảo nguyên."
+  }
+]

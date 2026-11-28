@@ -1,0 +1,114 @@
+---
+/**
+ * Sơ đồ 1 — Phả hệ các vua Trần (1225–1400).
+ * Mọi toạ độ được tính từ mảng `kings` bên dưới: sửa năm ở đây là hình đổi theo.
+ * tth = [năm bắt đầu, năm mất] của giai đoạn làm thái thượng hoàng.
+ */
+export const meta = {
+  title: 'Phả hệ các vua Trần',
+  caption: '12 đời vua trong 175 năm (1225–1400). Vòng kép đánh dấu những vua nhường ngôi sớm cho con để lên làm thái thượng hoàng. Năm ghi theo dương lịch, có thể lệch một năm so với sách tính theo âm lịch.',
+  order: 1,
+};
+
+interface King { n: number | null; name: string; from: number; to: number; rel: string; tth?: [number, number]; end?: string }
+const kings: King[] = [
+  { n: 1, name: 'Trần Thái Tông', from: 1225, to: 1258, rel: 'vua đầu triều', tth: [1258, 1277] },
+  { n: 2, name: 'Trần Thánh Tông', from: 1258, to: 1278, rel: 'con Thái Tông', tth: [1278, 1290] },
+  { n: 3, name: 'Trần Nhân Tông', from: 1278, to: 1293, rel: 'con Thánh Tông', tth: [1293, 1308] },
+  { n: 4, name: 'Trần Anh Tông', from: 1293, to: 1314, rel: 'con Nhân Tông', tth: [1314, 1320] },
+  { n: 5, name: 'Trần Minh Tông', from: 1314, to: 1329, rel: 'con Anh Tông', tth: [1329, 1357] },
+  { n: 6, name: 'Trần Hiến Tông', from: 1329, to: 1341, rel: 'con Minh Tông', end: 'mất khi đang ở ngôi' },
+  { n: 7, name: 'Trần Dụ Tông', from: 1341, to: 1369, rel: 'con Minh Tông', end: 'mất, không có con nối' },
+  { n: null, name: 'Dương Nhật Lễ', from: 1369, to: 1370, rel: 'con nuôi Trần Dục', end: 'bị phế' },
+  { n: 8, name: 'Trần Nghệ Tông', from: 1370, to: 1372, rel: 'con Minh Tông', tth: [1372, 1394] },
+  { n: 9, name: 'Trần Duệ Tông', from: 1373, to: 1377, rel: 'con Minh Tông', end: 'tử trận ở Champa' },
+  { n: 10, name: 'Trần Phế Đế', from: 1377, to: 1388, rel: 'con Duệ Tông', end: 'bị phế' },
+  { n: 11, name: 'Trần Thuận Tông', from: 1388, to: 1398, rel: 'con Nghệ Tông', end: 'bị ép nhường ngôi' },
+  { n: 12, name: 'Trần Thiếu Đế', from: 1398, to: 1400, rel: 'con Thuận Tông', end: 'bị Hồ Quý Ly phế' },
+];
+
+const W = 340;
+const ROW = 58;
+const cols = [kings.slice(0, 7), kings.slice(7)];
+const colH = (rows: King[]) => rows.length * ROW + 8;
+
+// dải thời gian tỉ lệ thật
+const Y0 = 1225, Y1 = 1400, SX = 10, SW = 320;
+const sx = (y: number) => SX + ((y - Y0) / (Y1 - Y0)) * SW;
+const tthYears = kings.reduce((s, k) => s + (k.tth ? k.tth[1] - k.tth[0] : 0), 0);
+const ticks = [1225, 1258, 1300, 1350, 1400];
+---
+<div class="dg dg-kings">
+  <p class="dg-note">
+    <span class="dg-key"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" class="k-ring" /><circle cx="18" cy="18" r="11" class="k-dot" /></svg> về sau làm thái thượng hoàng</span>
+    <span class="dg-key"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="11" class="k-dot" /></svg> vua nhà Trần</span>
+    <span class="dg-key"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="11" class="k-out" /></svg> không tính vào 12 đời vua</span>
+  </p>
+  <div class="dg-cols">
+    {cols.map((rows, ci) => (
+      <svg viewBox={`0 0 ${W} ${colH(rows)}`} role="img" aria-labelledby={`dg1-t${ci} dg1-d${ci}`}>
+        <title id={`dg1-t${ci}`}>{`Thứ tự nối ngôi các vua Trần, phần ${ci + 1}/2`}</title>
+        <desc id={`dg1-d${ci}`}>{rows.map((k) => `${k.name} ở ngôi ${k.from}–${k.to}, ${k.rel}${k.tth ? `, làm thái thượng hoàng ${k.tth[0]}–${k.tth[1]}` : ''}${k.end ? `, ${k.end}` : ''}`).join('; ')}.</desc>
+        <line x1="20" x2="20" y1={ci === 0 ? 24 : 0} y2={ci === 0 ? colH(rows) : (rows.length - 1) * ROW + 24} class="k-spine" />
+        {rows.map((k, i) => {
+          const y = i * ROW;
+          return (
+            <g>
+              {k.tth && <circle cx="20" cy={y + 24} r="16" class="k-ring" />}
+              <circle cx="20" cy={y + 24} r="12" class={k.n ? 'k-dot' : 'k-out'} />
+              <text x="20" y={y + 28.6} text-anchor="middle" class={k.n ? 'k-num' : 'k-num k-num--out'}>{k.n ?? '–'}</text>
+              <text x="46" y={y + 22} class="k-name">{k.name}</text>
+              <text x={W - 2} y={y + 22} text-anchor="end" class="k-yr">{k.from}–{k.to}</text>
+              <text x="46" y={y + 43} class="k-rel">{k.rel}{k.end ? ` · ${k.end}` : ''}</text>
+              {k.tth && <text x={W - 2} y={y + 43} text-anchor="end" class="k-tth">thượng hoàng đến {k.tth[1]}</text>}
+            </g>
+          );
+        })}
+      </svg>
+    ))}
+    <div class="dg-cell">
+      <svg viewBox={`0 0 ${W} 150`} role="img" aria-labelledby="dg1-ts dg1-ds">
+        <title id="dg1-ts">Dải thời gian: vua đang ở ngôi và thái thượng hoàng, 1225–1400</title>
+        <desc id="dg1-ds">Hàng trên là các đời vua nối nhau; hàng dưới là những quãng có thái thượng hoàng: {kings.filter((k) => k.tth).map((k) => `${k.tth![0]}–${k.tth![1]}`).join(', ')}.</desc>
+        <text x={SX} y="16" class="k-rel">Vua đang ở ngôi</text>
+        {kings.map((k, i) => (
+          <rect x={sx(k.from)} y="24" width={Math.max(sx(k.to) - sx(k.from) - 1, 1.2)} height="20" class={k.n ? (i % 2 ? 's-king s-king--b' : 's-king') : 's-out'} />
+        ))}
+        {kings.filter((k) => k.n && k.to - k.from >= 12).map((k) => (
+          <text x={(sx(k.from) + sx(k.to)) / 2 - 0.5} y="39" text-anchor="middle" class="s-num">{k.n}</text>
+        ))}
+        <text x={SX} y="70" class="k-tth">Thái thượng hoàng</text>
+        {kings.filter((k) => k.tth).map((k) => (
+          <rect x={sx(k.tth![0])} y="78" width={sx(k.tth![1]) - sx(k.tth![0]) - 1} height="20" class="s-tth" />
+        ))}
+        <line x1={SX} x2={SX + SW} y1="110" y2="110" class="s-axis" />
+        {ticks.map((t) => (
+          <g>
+            <line x1={sx(t)} x2={sx(t)} y1="106" y2="116" class="s-axis" />
+            <text x={sx(t)} y="134" text-anchor={t === Y0 ? 'start' : t === Y1 ? 'end' : 'middle'} class="k-yr">{t}</text>
+          </g>
+        ))}
+      </svg>
+      <p class="dg-text"><strong>Hai vua cùng lúc.</strong> Vua Trần thường nhường ngôi sớm cho con rồi lui về làm thái thượng hoàng, vẫn cùng quyết việc lớn. Cộng lại, khoảng {Math.round(tthYears / 10) * 10} trong 175 năm triều Trần có thượng hoàng đứng sau vua trẻ.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  .k-spine { stroke: var(--line); stroke-width: 2; }
+  .k-ring { fill: none; stroke: var(--accent); stroke-width: 1.8; }
+  .k-dot { fill: var(--accent); }
+  .k-out { fill: var(--surface); stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 3 2.5; }
+  .k-num { fill: var(--surface); font-family: var(--f-mono); font-size: 14.2px; font-weight: 600; }
+  .k-num--out { fill: var(--muted); }
+  .k-name { fill: var(--ink); font-family: var(--f-display); font-size: 16.5px; font-weight: 700; }
+  .k-yr { fill: var(--ink); font-family: var(--f-mono); font-size: 14.5px; font-weight: 500; }
+  .k-rel { fill: var(--muted); font-size: 14.5px; }
+  .k-tth { fill: var(--accent); font-size: 14.5px; font-weight: 600; }
+  .s-king { fill: var(--accent); }
+  .s-king--b { fill: color-mix(in srgb, var(--accent) 62%, var(--surface)); }
+  .s-out { fill: var(--muted); }
+  .s-num { fill: var(--surface); font-family: var(--f-mono); font-size: 14.2px; font-weight: 600; }
+  .s-tth { fill: none; stroke: var(--accent); stroke-width: 1.8; }
+  .s-axis { stroke: var(--muted); stroke-width: 1.2; }
+</style>

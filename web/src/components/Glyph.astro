@@ -1,0 +1,6 @@
+---
+/** Ký hiệu làn (không chỉ dựa vào màu): vn lá đề, sea sóng, cn mây cuộn, eu hoa bốn cánh, am mặt trời bậc thang. */
+interface Props { lane: string; class?: string }
+const { lane, class: cls } = Astro.props;
+---
+<svg class:list={['glyph', cls]} viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href={`#g-${lane}`} /></svg>

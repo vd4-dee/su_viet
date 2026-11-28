@@ -1,0 +1,28 @@
+---
+import Glyph from './Glyph.astro';
+import { fmtYears, LANE_META } from '../lib/lanes';
+import type { TimelineEvent } from '../lib/data';
+interface Props { event: TimelineEvent; order: number }
+const { event: e, order } = Astro.props;
+const ranged = e.yearEnd > e.yearStart;
+---
+<a
+  class:list={['card', `sig-${e.significance}`, { ranged }]}
+  id={`e=${e.id}`}
+  href={`#chi-tiet-${e.id}`}
+  data-event={e.id}
+  data-lane={e.lane}
+  data-sig={e.significance}
+  data-year={e.yearStart}
+  style={`--o:${order}`}
+>
+  <span class="card-meta">
+    <Glyph lane={e.lane} />
+    <span class="card-lane">{LANE_META[e.lane].name}</span>
+    <span class="yr">{fmtYears(e.yearStart, e.yearEnd)}</span>
+    {e.significance === 3 && <span class="card-turn">Bước ngoặt</span>}
+    {e.disputed && <span class="card-disp" title="Còn tranh luận"><span aria-hidden="true">?</span><span class="sr-only">còn tranh luận</span></span>}
+  </span>
+  <span class="card-title">{e.title}</span>
+  {e.significance === 3 && <span class="card-sum">{e.summary}</span>}
+</a>

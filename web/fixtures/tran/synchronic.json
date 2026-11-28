@@ -1,0 +1,31 @@
+[
+  {
+    "id": "nha-nguyen-xuong-phuong-nam",
+    "yearStart": 1279,
+    "yearEnd": 1293,
+    "headline": "Diệt xong Nam Tống, nhà Nguyên quay xuống phương Nam",
+    "insight": "Chỉ trong mười bốn năm, quân Nguyên đánh Champa, Đại Việt, Pagan rồi Java. Ba cuộc kháng chiến của nhà Trần là một phần của làn sóng ấy: nơi thì sụp đổ như Pagan, nơi thì đứng vững như Đại Việt và Champa, nơi thì nhân đó lập nước mới như Majapahit.",
+    "eventIds": [
+      "cn-1279-nhai-mon-nam-tong-diet-vong",
+      "sea-1282-nguyen-danh-champa",
+      "vn-1285-khang-chien-lan-hai",
+      "sea-1287-pagan-sup-do",
+      "vn-1288-bach-dang",
+      "sea-1293-nguyen-danh-java-majapahit"
+    ]
+  },
+  {
+    "id": "giua-the-ky-14-trat-tu-cu-lung-lay",
+    "yearStart": 1337,
+    "yearEnd": 1368,
+    "headline": "Giữa thế kỷ 14: chiến tranh, dịch bệnh và những triều đại mới",
+    "insight": "Khi châu Âu vừa sa vào Chiến tranh Trăm năm vừa mất hàng chục triệu người vì dịch hạch, ở châu Á nhà Nguyên tan rã và nhà Minh thay thế. Cùng những năm đó, người Thái dựng kinh đô Ayutthaya, còn ở châu Mỹ thành Tenochtitlan mới được lập chưa lâu.",
+    "eventIds": [
+      "eu-1337-chien-tranh-tram-nam",
+      "eu-1347-cai-chet-den",
+      "sea-1351-ayutthaya-thanh-lap",
+      "cn-1368-chu-nguyen-chuong-lap-nha-minh",
+      "am-1325-tenochtitlan"
+    ]
+  }
+]

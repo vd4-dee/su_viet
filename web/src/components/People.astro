@@ -1,0 +1,68 @@
+---
+import Glyph from './Glyph.astro';
+import EventChip from './EventChip.astro';
+import { loadPeriod } from '../lib/data';
+import { lifeBar } from '../lib/timeline';
+import { fmtLife, LANE_META, LANE_ORDER, PERIOD } from '../lib/lanes';
+const data = loadPeriod();
+const eventsOf = (pid: string) => data.events.filter((e) => e.people.includes(pid));
+const groups = LANE_ORDER.map((lane) => ({
+  lane,
+  people: data.people
+    .filter((p) => p.lane === lane)
+    .map((p) => {
+      const evs = eventsOf(p.id);
+      const bar = lifeBar(p, evs.flatMap((e) => [e.yearStart, e.yearEnd]));
+      return { p, evs, bar, sort: bar ? bar.left : 999 };
+    })
+    .sort((a, b) => a.sort - b.sort),
+})).filter((g) => g.people.length > 0);
+const ticks = [1200, 1250, 1300, 1350, 1400];
+const pct = (y: number) => ((y - PERIOD.from) / (PERIOD.to - PERIOD.from)) * 100;
+---
+<section class="section" id="nhan-vat" aria-labelledby="people-title">
+  <div class="wrap">
+    <h2 id="people-title">Nhân vật cùng thời</h2>
+    <p class="section-lead">Ai sống cùng thời với ai? Mỗi thanh là một đời người trên trục {PERIOD.from}–{PERIOD.to}. Đầu thanh mờ dần nghĩa là không rõ năm sinh hoặc năm mất. Bấm vào tên để đọc thêm.</p>
+    <div class="people">
+      <div class="people-axis" aria-hidden="true">
+        {ticks.map((y) => <span class="yr" style={`left:${pct(y)}%`}>{y}</span>)}
+      </div>
+      {groups.map((g) => (
+        <div class="people-group" data-lane={g.lane}>
+          <h3><Glyph lane={g.lane} />{LANE_META[g.lane].name}</h3>
+          <ul>
+            {g.people.map(({ p, evs, bar }) => (
+              <li>
+                <details class="person" id={`nv-${p.id}`} data-lane={p.lane}>
+                  <summary>
+                    <span class="person-name">{p.name}</span>
+                    <span class="yr person-life">{p.born === null && p.died === null ? <><span aria-hidden="true">?–?</span><span class="sr-only">không rõ năm sinh, năm mất</span></> : fmtLife(p.born, p.died)}</span>
+                    <span class="person-track" aria-hidden="true">
+                      {ticks.map((y) => <i class="person-tick" style={`left:${pct(y)}%`}></i>)}
+                      {bar && (
+                        <i
+                          class:list={['person-bar', { 'fade-start': bar.fadeStart, 'fade-end': bar.fadeEnd, 'cut-start': bar.cutStart, 'cut-end': bar.cutEnd }]}
+                          style={`left:${bar.left.toFixed(2)}%;width:${bar.width.toFixed(2)}%`}
+                        ></i>
+                      )}
+                    </span>
+                  </summary>
+                  <div class="person-more">
+                    <p class="person-role">{p.role}</p>
+                    <p>{p.oneLiner}</p>
+                    {evs.length > 0 && (
+                      <ul class="chip-list">
+                        {evs.map((e) => <li><EventChip event={e} /></li>)}
+                      </ul>
+                    )}
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

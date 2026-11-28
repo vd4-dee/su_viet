@@ -1,0 +1,17 @@
+---
+/**
+ * Toàn văn mọi sự kiện, dựng sẵn trong HTML. Hai vai trò:
+ *  - có JS: ẩn đi, làm nguồn nội dung cho bảng chi tiết (không cần tải JSON riêng);
+ *  - không JS: hiện ra như danh sách thẻ có neo, các thẻ trên dòng thời gian trỏ tới đây.
+ */
+import EventDetail from './EventDetail.astro';
+import { loadPeriod } from '../lib/data';
+const { events } = loadPeriod();
+---
+<section class="section all-events" id="toan-bo" aria-labelledby="all-title">
+  <div class="wrap wrap--narrow">
+    <h2 id="all-title">Toàn bộ sự kiện</h2>
+    <p class="section-lead">Trình duyệt đang tắt JavaScript nên các sự kiện được liệt kê đầy đủ ở đây.</p>
+    {events.map((e) => <EventDetail event={e} />)}
+  </div>
+</section>

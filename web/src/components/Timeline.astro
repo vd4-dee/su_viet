@@ -1,0 +1,115 @@
+---
+import Glyph from './Glyph.astro';
+import EventCard from './EventCard.astro';
+import { loadPeriod } from '../lib/data';
+import { buildBands } from '../lib/timeline';
+import { LANE_META, LANE_ORDER, PERIOD } from '../lib/lanes';
+const { events, overview } = loadPeriod();
+const bands = buildBands(events);
+const laneName = (id: (typeof LANE_ORDER)[number]) => overview.lanes.find((l) => l.id === id)?.name ?? LANE_META[id].name;
+const maxMarks = (b: (typeof bands)[number]) => Math.max(...LANE_ORDER.map((l) => b.rail[l].length));
+---
+<section class="section tl-section" id="dong-thoi-gian" aria-labelledby="tl-title">
+  <div class="wrap">
+    <h2 id="tl-title">Dòng thời gian song song</h2>
+    <p class="section-lead">
+      Thời gian chảy từ trên xuống. Cột bên trái là thanh ray: mỗi vạch dọc là một làn, mỗi chấm là một sự kiện, kể cả ở những làn đang tắt.{' '}
+      <span class="js-only">Phím <kbd>[</kbd> và <kbd>]</kbd> chuyển giữa các thập niên.</span>
+    </p>
+  </div>
+
+  <div class="tl wrap" id="tl">
+    <script is:inline>
+      // Chạy ngay để không nháy: quyết định làn mặc định theo URL hoặc bề rộng màn hình.
+      (function () {
+        var all = ['vn', 'sea', 'cn', 'eu', 'am'];
+        var q = new URLSearchParams(location.search);
+        var w = window.innerWidth;
+        var max = w >= 640 && w < 1024 ? 3 : 5;
+        var lanes = (q.get('lan') || '').split(',').filter(function (l) { return all.indexOf(l) > -1; }).slice(0, max);
+        var custom = lanes.length > 0;
+        if (!custom) lanes = w < 640 ? ['vn', 'sea'] : w < 1024 ? ['vn', 'sea', 'cn'] : all.slice();
+        var m = /^#(?:e=)?((vn|cn|sea|eu|am)-\d{3,4}-[a-z0-9-]+)$/.exec(location.hash);
+        if (m && lanes.indexOf(m[2]) < 0) { if (lanes.length >= max) lanes.pop(); lanes.push(m[2]); }
+        var tl = document.getElementById('tl');
+        all.forEach(function (l) { if (lanes.indexOf(l) < 0) tl.classList.add('off-' + l); });
+        var major = q.get('muc') === '3';
+        if (major) tl.classList.add('only-major');
+        window.__tl = { lanes: lanes, major: major, custom: custom };
+      })();
+    </script>
+
+    <div class="tl-controls js-only" id="tl-controls">
+      <div class="lane-chips" role="group" aria-label="Bật tắt làn">
+        {LANE_ORDER.map((lane) => (
+          <button type="button" class="lane-chip" data-lane={lane} data-name={laneName(lane)} aria-pressed="true">
+            <Glyph lane={lane} />
+            <span class="lane-chip-short">{LANE_META[lane].short}</span>
+            <span class="lane-chip-full">{laneName(lane)}</span>
+          </button>
+        ))}
+      </div>
+      <div class="tl-row2">
+        <button type="button" class="year-pill" id="year-pill" aria-haspopup="dialog" aria-controls="jump">
+          <span class="year-pill-k">Đang xem</span>
+          <span class="yr" id="year-pill-v">{PERIOD.from}–{PERIOD.to}</span>
+          <svg viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.5 6 8l3.5-3.5" /></svg>
+        </button>
+        <button type="button" class="sig-toggle" id="sig-toggle" aria-pressed="false">
+          <span class="sig-box" aria-hidden="true"></span>
+          Chỉ bước ngoặt
+        </button>
+      </div>
+      <div class="colheads" aria-hidden="true">
+        {LANE_ORDER.map((lane) => (
+          <div class="colhead" data-lane={lane}><Glyph lane={lane} /><span>{laneName(lane)}</span></div>
+        ))}
+      </div>
+    </div>
+
+    <ol class="bands">
+      {bands.map((b) => (
+        <li class:list={['band', { 'band--sub': b.sub, 'band--none': b.total === 0 }]} id={b.id} data-from={b.from} data-to={b.to} data-label={b.label} style={`--marks:${maxMarks(b)}`}>
+          <div class="rail">
+            <h3 class="band-label"><span class="yr">{b.tick}</span><span class="sr-only"> đến {b.to}</span></h3>
+            <div class="rail-tracks">
+              {LANE_ORDER.map((lane) => (
+                <div class="rail-track" data-lane={lane}>
+                  {b.through[lane].map((t) => <i class="rail-bar" style={`top:0;height:${t.bar.toFixed(1)}%`}></i>)}
+                  {b.rail[lane].map((m) => (
+                    <>
+                      {m.bar !== null && <i class="rail-bar" style={`top:${m.top.toFixed(1)}%;height:${m.bar.toFixed(1)}%`}></i>}
+                      <a class={`rail-dot s${m.sig}`} href={`#e=${m.id}`} data-event={m.id} data-lane={lane} tabindex="-1" style={`top:${m.top.toFixed(1)}%`} aria-label={`${LANE_META[lane].name}, ${m.years}: ${m.title}`}></a>
+                    </>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div class="band-main">
+            <div class="band-body">
+              {LANE_ORDER.map((lane) => (
+                <div class="cell" data-lane={lane}>
+                  {b.byLane[lane].map((e) => <EventCard event={e} order={b.order.get(e.id) ?? 0} />)}
+                </div>
+              ))}
+            </div>
+            <div class="band-foot js-only">
+              <button type="button" class="more-btn" hidden></button>
+              <p class="band-empty" hidden>Chưa có sự kiện ở làn đang bật</p>
+              <div class="band-hidden">
+                {LANE_ORDER.filter((l) => b.byLane[l].length > 0).map((lane) => (
+                  <button type="button" class="hidden-chip" data-lane={lane} data-n={b.byLane[lane].length} data-n3={b.byLane[lane].filter((e) => e.significance === 3).length}>
+                    <Glyph lane={lane} />
+                    <span>{LANE_META[lane].short} +{b.byLane[lane].length}</span>
+                    <span class="sr-only">: bật làn {LANE_META[lane].name}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

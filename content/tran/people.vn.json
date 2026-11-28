@@ -1,0 +1,128 @@
+[
+  {
+    "id": "p-tran-thu-do",
+    "lane": "vn",
+    "name": "Trần Thủ Độ",
+    "born": 1194,
+    "died": 1264,
+    "role": "Thái sư, người dựng nên triều Trần",
+    "oneLiner": "Kiến trúc sư của cuộc chuyển ngôi Lý – Trần: quyết đoán, nhiều thủ đoạn, nhưng cũng là chỗ dựa vững của triều đình trong cuộc kháng chiến năm 1258."
+  },
+  {
+    "id": "p-ly-chieu-hoang",
+    "lane": "vn",
+    "name": "Lý Chiêu Hoàng",
+    "born": 1218,
+    "died": 1278,
+    "role": "Vua cuối cùng của nhà Lý, nữ hoàng duy nhất trong sử Việt",
+    "oneLiner": "Lên ngôi khi còn là một cô bé, rồi nhường ngôi cho chồng là Trần Cảnh, khép lại hơn hai trăm năm nhà Lý."
+  },
+  {
+    "id": "p-tran-thai-tong",
+    "lane": "vn",
+    "name": "Trần Thái Tông (Trần Cảnh)",
+    "born": 1218,
+    "died": 1277,
+    "role": "Vua đầu tiên của nhà Trần",
+    "oneLiner": "Lên ngôi lúc 8 tuổi, trưởng thành thành vị vua cầm quân đánh lui quân Mông Cổ năm 1258 và là tác giả sách Phật học Khóa hư lục."
+  },
+  {
+    "id": "p-tran-thanh-tong",
+    "lane": "vn",
+    "name": "Trần Thánh Tông (Trần Hoảng)",
+    "born": 1240,
+    "died": 1290,
+    "role": "Vua thứ hai nhà Trần, Thái thượng hoàng thời kháng chiến",
+    "oneLiner": "Vị thượng hoàng triệu tập bô lão ở điện Diên Hồng, cùng con là Nhân Tông lãnh đạo hai cuộc kháng chiến 1285 và 1287–1288."
+  },
+  {
+    "id": "p-tran-nhan-tong",
+    "lane": "vn",
+    "name": "Trần Nhân Tông (Trần Khâm)",
+    "born": 1258,
+    "died": 1308,
+    "role": "Vua thứ ba nhà Trần, sơ tổ Thiền phái Trúc Lâm",
+    "oneLiner": "Ông vua hai lần thắng quân Nguyên, rồi rời ngai vàng lên núi Yên Tử tu hành và lập ra dòng thiền của người Việt."
+  },
+  {
+    "id": "p-tran-hung-dao",
+    "lane": "vn",
+    "name": "Trần Hưng Đạo (Trần Quốc Tuấn)",
+    "born": null,
+    "died": 1300,
+    "role": "Quốc công tiết chế, tổng chỉ huy quân đội Đại Việt",
+    "oneLiner": "Gác thù riêng của cha để lo việc nước, viết Hịch tướng sĩ và chỉ huy các chiến thắng 1285, 1288; được dân gian tôn là Đức Thánh Trần."
+  },
+  {
+    "id": "p-tran-quang-khai",
+    "lane": "vn",
+    "name": "Trần Quang Khải",
+    "born": 1241,
+    "died": 1294,
+    "role": "Thượng tướng Thái sư, Chiêu Minh đại vương",
+    "oneLiner": "Con trai Trần Thái Tông, vị tể tướng cầm quân thắng trận Chương Dương năm 1285 và để lại bài thơ Tụng giá hoàn kinh sư."
+  },
+  {
+    "id": "p-tran-khanh-du",
+    "lane": "vn",
+    "name": "Trần Khánh Dư",
+    "born": null,
+    "died": null,
+    "role": "Nhân Huệ vương, tướng trấn giữ Vân Đồn",
+    "oneLiner": "Vị tướng từng bị cách chức phải đi bán than, được dùng lại ở Bình Than và đánh tan đoàn thuyền lương của quân Nguyên ở Vân Đồn."
+  },
+  {
+    "id": "p-le-van-huu",
+    "lane": "vn",
+    "name": "Lê Văn Hưu",
+    "born": 1230,
+    "died": 1322,
+    "role": "Sử gia, tác giả Đại Việt sử ký",
+    "oneLiner": "Người soạn bộ quốc sử đầu tiên của Đại Việt còn biết tên tác giả, xong năm 1272; sách đã mất nhưng lời bình của ông còn trong Toàn thư."
+  },
+  {
+    "id": "p-han-thuyen",
+    "lane": "vn",
+    "name": "Hàn Thuyên (Nguyễn Thuyên)",
+    "born": null,
+    "died": null,
+    "role": "Thượng thư bộ Hình, nhà thơ",
+    "oneLiner": "Vị quan được vua ban họ Hàn sau bài văn tế cá sấu năm 1282; sử coi ông là người mở đầu phong trào làm thơ phú bằng tiếng Việt."
+  },
+  {
+    "id": "p-huyen-tran",
+    "lane": "vn",
+    "name": "Huyền Trân công chúa",
+    "born": null,
+    "died": null,
+    "role": "Công chúa nhà Trần, hoàng hậu Champa",
+    "oneLiner": "Con gái Trần Nhân Tông, năm 1306 về làm dâu Champa; cuộc hôn nhân ấy đưa hai châu Ô, Lý vào bản đồ Đại Việt."
+  },
+  {
+    "id": "p-chu-van-an",
+    "lane": "vn",
+    "name": "Chu Văn An",
+    "born": 1292,
+    "died": 1370,
+    "role": "Nhà giáo, Tư nghiệp Quốc Tử Giám",
+    "oneLiner": "Người thầy nổi tiếng thẳng thắn: dâng sớ xin chém bảy nịnh thần, không được nghe thì từ quan về Chí Linh dạy học."
+  },
+  {
+    "id": "p-tran-nghe-tong",
+    "lane": "vn",
+    "name": "Trần Nghệ Tông (Trần Phủ)",
+    "born": 1321,
+    "died": 1394,
+    "role": "Vua rồi Thái thượng hoàng cuối thời Trần",
+    "oneLiner": "Giành lại ngôi cho họ Trần năm 1370, nhưng suốt hơn hai mươi năm làm thượng hoàng lại đặt trọn lòng tin vào Hồ Quý Ly."
+  },
+  {
+    "id": "p-ho-quy-ly",
+    "lane": "vn",
+    "name": "Hồ Quý Ly (Lê Quý Ly)",
+    "born": 1336,
+    "died": null,
+    "role": "Quyền thần cuối Trần, vua sáng lập nhà Hồ",
+    "oneLiner": "Nhà cải cách táo bạo với tiền giấy, hạn điền, đổi phép thi; năm 1400 truất ngôi nhà Trần, lập nhà Hồ, đổi quốc hiệu là Đại Ngu."
+  }
+]

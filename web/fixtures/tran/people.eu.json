@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p-john-anh",
+    "lane": "eu",
+    "name": "Vua John của Anh",
+    "born": 1166,
+    "died": 1216,
+    "role": "Vua nước Anh",
+    "oneLiner": "Vị vua mất đất, thua trận và bị quý tộc buộc chấp nhận Magna Carta."
+  },
+  {
+    "id": "p-marco-polo",
+    "lane": "eu",
+    "name": "Marco Polo",
+    "born": 1254,
+    "died": 1324,
+    "role": "Thương nhân Venice",
+    "oneLiner": "Sống nhiều năm ở triều Nguyên và kể lại trong cuốn du ký nổi tiếng nhất thời Trung cổ."
+  },
+  {
+    "id": "p-edward-iii",
+    "lane": "eu",
+    "name": "Edward III",
+    "born": 1312,
+    "died": 1377,
+    "role": "Vua nước Anh",
+    "oneLiner": "Đòi ngôi vua Pháp và mở đầu Chiến tranh Trăm năm."
+  }
+]

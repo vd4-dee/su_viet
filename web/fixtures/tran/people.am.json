@@ -1,0 +1,20 @@
+[
+  {
+    "id": "p-tenoch",
+    "lane": "am",
+    "name": "Tenoch",
+    "born": null,
+    "died": null,
+    "role": "Thủ lĩnh người Mexica theo truyền thuyết",
+    "oneLiner": "Người dẫn dắt người Mexica lúc lập thành; tên ông gắn với tên Tenochtitlan."
+  },
+  {
+    "id": "p-acamapichtli",
+    "lane": "am",
+    "name": "Acamapichtli",
+    "born": null,
+    "died": 1395,
+    "role": "Tlatoani đầu tiên của Tenochtitlan",
+    "oneLiner": "Vị vua mở đầu dòng vua Aztec kéo dài tới khi người Tây Ban Nha tới."
+  }
+]

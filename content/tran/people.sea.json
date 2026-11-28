@@ -1,0 +1,83 @@
+[
+  {
+    "id": "p-jayavarman-vii",
+    "lane": "sea",
+    "name": "Jayavarman VII",
+    "born": null,
+    "died": null,
+    "role": "Vua Angkor (Chân Lạp), trị vì từ 1181 đến khoảng 1218",
+    "oneLiner": "Vị vua Phật tử đuổi quân Chăm khỏi Angkor, dựng Angkor Thom và đền Bayon với những tháp mặt người mỉm cười; năm sinh, năm mất chỉ biết ước chừng."
+  },
+  {
+    "id": "p-ramkhamhaeng",
+    "lane": "sea",
+    "name": "Ramkhamhaeng (Ram Khăm Hẻng)",
+    "born": null,
+    "died": 1298,
+    "role": "Vua Sukhothai, trị vì khoảng 1279–1298",
+    "oneLiner": "Vị vua nổi tiếng nhất của Sukhothai, được truyền thống Thái coi là người đặt ra chữ Thái và mở rộng vương quốc; năm mất còn có ý kiến khác."
+  },
+  {
+    "id": "p-che-man",
+    "lane": "sea",
+    "name": "Chế Mân (Jaya Simhavarman III)",
+    "born": null,
+    "died": 1307,
+    "role": "Vua Champa, trị vì khoảng 1288–1307",
+    "oneLiner": "Thời trẻ là thái tử Harijit cầm quân chống Nguyên; làm vua thì kết thân với Đại Việt, cưới công chúa Huyền Trân và dâng hai châu Ô, Lý."
+  },
+  {
+    "id": "p-che-bong-nga",
+    "lane": "sea",
+    "name": "Chế Bồng Nga",
+    "born": null,
+    "died": 1390,
+    "role": "Vua Champa, trị vì khoảng 1360–1390",
+    "oneLiner": "Vị vua thiện chiến đưa Champa hồi sinh, nhiều lần đem thuỷ quân đánh vào tận Thăng Long, tử trận trên sông Hải Triều năm 1390."
+  },
+  {
+    "id": "p-chu-dat-quan",
+    "lane": "sea",
+    "name": "Chu Đạt Quan (Zhou Daguan)",
+    "born": null,
+    "died": null,
+    "role": "Thành viên sứ đoàn nhà Nguyên tới Angkor, tác giả Chân Lạp phong thổ ký",
+    "oneLiner": "Người Ôn Châu theo sứ đoàn nhà Nguyên sống gần một năm ở Angkor (1296–1297), để lại bản tường thuật tận mắt duy nhất về kinh đô này."
+  },
+  {
+    "id": "p-raden-wijaya",
+    "lane": "sea",
+    "name": "Raden Wijaya (Kertarajasa Jayawardhana)",
+    "born": null,
+    "died": 1309,
+    "role": "Vua sáng lập Majapahit trên đảo Java, trị vì 1293–1309",
+    "oneLiner": "Con rể vua Kertanagara, mượn tay quân Nguyên diệt kẻ thù rồi quay sang đánh đuổi họ, lập nên vương quốc Majapahit."
+  },
+  {
+    "id": "p-gajah-mada",
+    "lane": "sea",
+    "name": "Gajah Mada",
+    "born": null,
+    "died": 1364,
+    "role": "Tể tướng (mahapatih) của Majapahit",
+    "oneLiner": "Vị tể tướng quyền lực đưa Majapahit lên đỉnh cao, gắn với lời thề Palapa quyết gom các đảo về một mối; nay là anh hùng dân tộc Indonesia."
+  },
+  {
+    "id": "p-ramathibodi-i",
+    "lane": "sea",
+    "name": "Ramathibodi I (U Thong)",
+    "born": null,
+    "died": 1369,
+    "role": "Vua sáng lập Ayutthaya, trị vì 1351–1369",
+    "oneLiner": "Người dựng kinh đô Ayutthaya trên một hòn đảo giữa các dòng sông, mở đầu vương quốc Xiêm tồn tại hơn bốn thế kỷ."
+  },
+  {
+    "id": "p-fa-ngum",
+    "lane": "sea",
+    "name": "Fa Ngum (Phà Ngừm)",
+    "born": null,
+    "died": null,
+    "role": "Vua sáng lập Lan Xang, lên ngôi năm 1353",
+    "oneLiner": "Hoàng thân người Lào lớn lên ở triều đình Angkor, đem quân về thống nhất các mường Lào thành Lan Xang, xứ Triệu Voi."
+  }
+]

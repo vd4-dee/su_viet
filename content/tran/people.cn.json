@@ -1,0 +1,83 @@
+[
+  {
+    "id": "p-thanh-cat-tu-han",
+    "lane": "cn",
+    "name": "Thành Cát Tư Hãn (Thiết Mộc Chân)",
+    "born": 1162,
+    "died": 1227,
+    "role": "Người sáng lập đế quốc Mông Cổ, Đại Hãn từ năm 1206",
+    "oneLiner": "Từ một cậu bé mồ côi cha trên thảo nguyên, ông thống nhất các bộ lạc Mông Cổ, mở đầu một đế quốc khổng lồ. Năm sinh là ước đoán."
+  },
+  {
+    "id": "p-oa-khoat-dai",
+    "lane": "cn",
+    "name": "Oa Khoát Đài",
+    "born": 1186,
+    "died": 1241,
+    "role": "Đại Hãn thứ hai của đế quốc Mông Cổ (1229–1241)",
+    "oneLiner": "Con trai thứ ba của Thành Cát Tư Hãn, người diệt nước Kim năm 1234 và dựng kinh đô Karakorum."
+  },
+  {
+    "id": "p-mong-kha",
+    "lane": "cn",
+    "name": "Mông Kha",
+    "born": 1209,
+    "died": 1259,
+    "role": "Đại Hãn thứ tư của đế quốc Mông Cổ (1251–1259)",
+    "oneLiner": "Cháu nội Thành Cát Tư Hãn, phát động cuộc tổng tấn công Nam Tống và mất khi vây thành Điếu Ngư."
+  },
+  {
+    "id": "p-hot-tat-liet",
+    "lane": "cn",
+    "name": "Hốt Tất Liệt (Nguyên Thế Tổ)",
+    "born": 1215,
+    "died": 1294,
+    "role": "Đại Hãn Mông Cổ từ năm 1260, hoàng đế sáng lập nhà Nguyên",
+    "oneLiner": "Em trai Mông Kha, người diệt Nam Tống và thống nhất Trung Quốc, nhưng thất bại ở Nhật Bản, Đại Việt, Champa và Java."
+  },
+  {
+    "id": "p-ngot-luong-hop-thai",
+    "lane": "cn",
+    "name": "Ngột Lương Hợp Thai",
+    "born": 1201,
+    "died": 1272,
+    "role": "Tướng Mông Cổ, chỉ huy quân ở Vân Nam",
+    "oneLiner": "Con trai danh tướng Tốc Bất Đài, bình định Đại Lý rồi dẫn quân đánh Đại Việt lần thứ nhất năm 1258. Năm sinh, năm mất là ước đoán."
+  },
+  {
+    "id": "p-van-thien-tuong",
+    "lane": "cn",
+    "name": "Văn Thiên Tường",
+    "born": 1236,
+    "died": 1283,
+    "role": "Thừa tướng, nhà thơ cuối thời Nam Tống",
+    "oneLiner": "Đỗ trạng nguyên, cầm quân chống Nguyên đến cùng; bị bắt vẫn từ chối làm quan cho Hốt Tất Liệt và chịu chết."
+  },
+  {
+    "id": "p-marco-polo",
+    "lane": "cn",
+    "name": "Marco Polo",
+    "born": 1254,
+    "died": 1324,
+    "role": "Thương nhân, nhà du hành người Venice",
+    "oneLiner": "Sống khoảng mười bảy năm dưới triều Hốt Tất Liệt; cuốn sách kể chuyến đi của ông giới thiệu Trung Quốc với châu Âu."
+  },
+  {
+    "id": "p-nguyen-thanh-tong",
+    "lane": "cn",
+    "name": "Nguyên Thành Tông (Thiết Mộc Nhi)",
+    "born": 1265,
+    "died": 1307,
+    "role": "Hoàng đế thứ hai của nhà Nguyên (1294–1307)",
+    "oneLiner": "Cháu nội Hốt Tất Liệt, vừa lên ngôi đã huỷ kế hoạch đánh Đại Việt và ngừng các cuộc viễn chinh xa."
+  },
+  {
+    "id": "p-chu-nguyen-chuong",
+    "lane": "cn",
+    "name": "Chu Nguyên Chương (Minh Thái Tổ, Hồng Vũ)",
+    "born": 1328,
+    "died": 1398,
+    "role": "Thủ lĩnh khởi nghĩa, hoàng đế sáng lập nhà Minh (1368–1398)",
+    "oneLiner": "Mồ côi vì đói và dịch, từng đi tu và ăn xin, rồi gia nhập quân Khăn Đỏ và trở thành hoàng đế."
+  }
+]

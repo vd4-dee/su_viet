@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p-tran-thai-tong",
+    "lane": "vn",
+    "name": "Trần Thái Tông",
+    "born": 1218,
+    "died": 1277,
+    "role": "Vua đầu tiên của nhà Trần",
+    "oneLiner": "Lên ngôi khi mới tám tuổi, về sau trực tiếp cầm quân trong cuộc kháng chiến năm 1258."
+  },
+  {
+    "id": "p-tran-hung-dao",
+    "lane": "vn",
+    "name": "Trần Hưng Đạo",
+    "born": null,
+    "died": 1300,
+    "role": "Quốc công Tiết chế, tổng chỉ huy quân đội",
+    "oneLiner": "Tên thật là Trần Quốc Tuấn, người chỉ huy hai cuộc kháng chiến năm 1285 và 1288."
+  },
+  {
+    "id": "p-tran-nhan-tong",
+    "lane": "vn",
+    "name": "Trần Nhân Tông",
+    "born": 1258,
+    "died": 1308,
+    "role": "Vua thứ ba của nhà Trần, tổ Thiền phái Trúc Lâm",
+    "oneLiner": "Ông vua hai lần thắng quân Nguyên rồi rời ngai vàng lên núi Yên Tử tu hành."
+  },
+  {
+    "id": "p-ho-quy-ly",
+    "lane": "vn",
+    "name": "Hồ Quý Ly",
+    "born": 1336,
+    "died": null,
+    "role": "Quyền thần cuối thời Trần, vua đầu của nhà Hồ",
+    "oneLiner": "Nhà cải cách táo bạo với tiền giấy và hạn điền, cũng là người chấm dứt triều Trần."
+  }
+]

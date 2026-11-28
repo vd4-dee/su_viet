@@ -1,0 +1,185 @@
+---
+/**
+ * Sơ đồ 2 — Ba lần kháng chiến chống Mông–Nguyên.
+ * Sơ đồ giản lược, KHÔNG theo tỉ lệ: chỉ giữ đúng phương hướng tương đối
+ * (tây bắc = Vân Nam, bắc = Lạng Sơn, nam = Champa, đông = biển).
+ * Không nêu quân số vì các nguồn chép khác nhau.
+ */
+export const meta = {
+  title: 'Ba lần kháng chiến chống Mông–Nguyên',
+  caption: 'Sơ đồ giản lược, không theo tỉ lệ. So sánh hướng tiến quân, các trận chính và kết cục của ba lần 1258, 1285 và 1287–1288. Không ghi quân số vì các nguồn chép rất khác nhau.',
+  order: 2,
+};
+
+type Pt = [number, number];
+interface Arrow { d: string; kind: 'in' | 'out' | 'sea' }
+interface Label { x: number; y: number; text: string; sub?: string; anchor?: 'start' | 'end' | 'middle' }
+interface Battle { n: number; at: Pt; name: string; note: string }
+interface Panel {
+  riverLabel: Label; rot?: number;
+  id: string; no: string; years: string; tl: Label; arrows: Arrow[]; labels: Label[]; battles: Battle[];
+  commanders: string; direction: string; outcome: string; showVK?: boolean;
+}
+
+const TL: Pt = [150, 100];
+const VK: Pt = [244, 70];
+const panels: Panel[] = [
+  {
+    id: 'l1', no: 'Lần 1', years: '1258',
+    tl: { x: 164, y: 92, text: 'Thăng Long' },
+    arrows: [
+      { kind: 'in', d: 'M12,84 C52,92 96,108 134,107' },
+      { kind: 'out', d: 'M140,86 C112,66 84,52 50,44' },
+    ],
+    riverLabel: { x: 200, y: 178, text: 'sông Hồng', anchor: 'end' },
+    labels: [{ x: 10, y: 130, text: 'Ngột Lương Hợp Thai', sub: 'từ Vân Nam xuống' }],
+    battles: [
+      { n: 1, at: [83, 73], name: 'Bình Lệ Nguyên', note: 'voi chiến quân Trần không cản nổi kỵ binh; triều đình rút lui, bỏ trống Thăng Long.' },
+      { n: 2, at: [176, 114], name: 'Đông Bộ Đầu', note: 'quân Trần ngược sông đánh úp, lấy lại Thăng Long.' },
+    ],
+    commanders: 'Ngột Lương Hợp Thai',
+    direction: 'một mũi từ Vân Nam, men theo sông Hồng xuống Thăng Long',
+    outcome: 'Quân Mông Cổ chiếm Thăng Long ít ngày rồi phải rút về Vân Nam.',
+  },
+  {
+    id: 'l2', no: 'Lần 2', years: '1285', showVK: false,
+    tl: { x: 166, y: 98, text: 'Thăng Long' }, riverLabel: { x: 34, y: 86, text: 'sông Hồng' }, rot: 16,
+    arrows: [
+      { kind: 'in', d: 'M206,30 C204,50 180,66 158,86' },
+      { kind: 'in', d: 'M92,172 C108,156 128,134 143,116' },
+      { kind: 'out', d: 'M254,58 C260,44 262,30 260,14' },
+    ],
+    labels: [
+      { x: 198, y: 20, text: 'Thoát Hoan', sub: 'qua Lạng Sơn', anchor: 'end' },
+      { x: 10, y: 168, text: 'Toa Đô', sub: 'từ Champa lên' },
+    ],
+    battles: [
+      { n: 1, at: [204, 141], name: 'Hàm Tử', note: 'Trần Nhật Duật thắng trận mở màn cuộc phản công.' },
+      { n: 2, at: [180, 117], name: 'Chương Dương', note: 'Trần Quang Khải thắng lớn, quân Trần lấy lại Thăng Long.' },
+      { n: 3, at: [224, 167], name: 'Tây Kết', note: 'tướng Toa Đô tử trận.' },
+      { n: 4, at: VK, name: 'Vạn Kiếp', note: 'Thoát Hoan bị chặn đánh trên đường tháo chạy về nước.' },
+    ],
+    commanders: 'Thoát Hoan (con Hốt Tất Liệt) và Toa Đô',
+    direction: 'hai gọng kìm: Thoát Hoan từ phía bắc qua Lạng Sơn, Toa Đô từ Champa đánh ngược ra',
+    outcome: 'Sau khoảng nửa năm, quân Nguyên bị đánh bật khỏi Đại Việt.',
+  },
+  {
+    id: 'l3', no: 'Lần 3', years: '1287–1288', showVK: true,
+    tl: { x: 138, y: 124, text: 'Thăng Long', anchor: 'end' }, riverLabel: { x: 34, y: 86, text: 'sông Hồng' }, rot: 16,
+    arrows: [
+      { kind: 'in', d: 'M206,30 C206,48 218,58 233,65' },
+      { kind: 'sea', d: 'M330,24 C326,56 316,84 290,112' },
+      { kind: 'out', d: 'M254,58 C260,44 262,30 260,14' },
+    ],
+    labels: [
+      { x: 198, y: 20, text: 'Thoát Hoan', sub: 'đường bộ', anchor: 'end' },
+      { x: 334, y: 168, text: 'Ô Mã Nhi', sub: 'đường biển', anchor: 'end' },
+    ],
+    battles: [
+      { n: 1, at: [316, 70], name: 'Vân Đồn', note: 'Trần Khánh Dư đánh tan đoàn thuyền lương của Trương Văn Hổ.' },
+      { n: 2, at: [276, 124], name: 'Bạch Đằng (1288)', note: 'Trần Hưng Đạo dùng cọc ngầm và thuỷ triều diệt thuỷ quân, bắt sống Ô Mã Nhi.' },
+    ],
+    commanders: 'Thoát Hoan; thuỷ quân Ô Mã Nhi và Phàn Tiếp',
+    direction: 'đường bộ từ phía bắc, đường thuỷ từ biển vào, cùng hội quân ở Vạn Kiếp',
+    outcome: 'Hết lương, quân Nguyên rút; thuỷ quân bị diệt trên sông Bạch Đằng. Nhà Nguyên không sang đánh lần nào nữa.',
+  },
+];
+
+const river = 'M6,52 C60,60 110,85 150,100 C185,113 205,140 224,167 C232,178 242,188 254,196';
+const stream = 'M244,70 C256,86 266,104 276,124';
+const coast = 'M326,4 C292,40 302,90 276,124 S252,170 254,200';
+const waves: Pt[] = [[300, 172], [318, 118], [290, 196]];
+---
+<div class="dg dg-wars">
+  <p class="dg-note">
+    <span class="dg-tag">Sơ đồ giản lược, không theo tỉ lệ</span>
+    <span class="dg-key"><svg viewBox="0 0 36 20" aria-hidden="true"><path d="M2,10 H26" class="w-arr-in" /><path d="M24,4 L34,10 L24,16 Z" class="w-head" /></svg> quân Mông–Nguyên tiến</span>
+    <span class="dg-key"><svg viewBox="0 0 36 20" aria-hidden="true"><path d="M2,10 H26" class="w-arr-out" /><path d="M24,4 L34,10 L24,16 Z" class="w-head" /></svg> rút chạy</span>
+    <span class="dg-key"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" class="w-bt" /></svg> trận đánh, số là thứ tự</span>
+  </p>
+  <div class="dg-cols">
+    {panels.map((p) => (
+      <article class="dg-cell w-panel" aria-labelledby={`dg2-h-${p.id}`}>
+        <h3 id={`dg2-h-${p.id}`}><span class="w-no">{p.no}</span><span class="yr">{p.years}</span></h3>
+        <svg viewBox="0 0 340 200" role="img" aria-labelledby={`dg2-t-${p.id} dg2-d-${p.id}`}>
+          <title id={`dg2-t-${p.id}`}>{`Sơ đồ giản lược ${p.no.toLowerCase()} (${p.years})`}</title>
+          <desc id={`dg2-d-${p.id}`}>{`Không theo tỉ lệ. Tướng giặc: ${p.commanders}. Hướng đánh: ${p.direction}. Các trận: ${p.battles.map((b) => `${b.n}. ${b.name}`).join('; ')}. ${p.outcome}`}</desc>
+          <defs>
+            <marker id={`dg2-a-${p.id}`} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" class="w-head" /></marker>
+          </defs>
+          <rect x="0.75" y="0.75" width="338.5" height="198.5" rx="10" class="w-frame" />
+          <path d={`${coast} L339,200 L339,4 Z`} class="w-sea" />
+          <path d={coast} class="w-coast" />
+          {(p.id === 'l3' ? waves.slice(1, 2) : waves).map(([x, y]) => <path d={`M${x},${y} q4,-5 8,0 t8,0 t8,0`} class="w-wave" />)}
+          <path d={river} class="w-river" />
+          {p.id !== 'l1' && <path d={stream} class="w-river w-river--s" />}
+          <text x={p.riverLabel.x} y={p.riverLabel.y} text-anchor={p.riverLabel.anchor ?? 'start'} class="w-geo" transform={p.rot ? `rotate(${p.rot} ${p.riverLabel.x} ${p.riverLabel.y})` : undefined}>{p.riverLabel.text}</text>
+          {p.id !== 'l3' && <text x="334" y="190" text-anchor="end" class="w-geo">Biển Đông</text>}
+          <g class="w-compass" aria-hidden="true"><path d="M17,42 V25 M12,31 L17,24 L22,31" /><text x="17" y="19" text-anchor="middle">B</text></g>
+
+          {p.arrows.map((a) => <path d={a.d} class={`w-arr-${a.kind}`} marker-end={`url(#dg2-a-${p.id})`} />)}
+
+          <rect x={TL[0] - 6.5} y={TL[1] - 6.5} width="13" height="13" rx="2" class="w-city" />
+          <text x={p.tl.x} y={p.tl.y} text-anchor={p.tl.anchor ?? 'start'} class="w-place">{p.tl.text}</text>
+          {p.showVK && <g><circle cx={VK[0]} cy={VK[1]} r="5" class="w-base" /><text x={VK[0] - 8} y={VK[1] + 20} text-anchor="end" class="w-geo">Vạn Kiếp</text></g>}
+
+          {p.labels.map((l) => (
+            <g>
+              <text x={l.x} y={l.y} text-anchor={l.anchor ?? 'start'} class="w-cmd">{l.text}</text>
+              {l.sub && <text x={l.x} y={l.y + 16} text-anchor={l.anchor ?? 'start'} class="w-sub">{l.sub}</text>}
+            </g>
+          ))}
+          {p.battles.map((b) => (
+            <g>
+              <circle cx={b.at[0]} cy={b.at[1]} r="11" class="w-bt" />
+              <text x={b.at[0]} y={b.at[1] + 4.8} text-anchor="middle" class="w-btn">{b.n}</text>
+            </g>
+          ))}
+        </svg>
+        <dl class="w-facts">
+          <div><dt>Tướng giặc</dt><dd>{p.commanders}</dd></div>
+          <div><dt>Hướng đánh</dt><dd>{p.direction}</dd></div>
+          <div>
+            <dt>Trận chính</dt>
+            <dd>
+              <ol>{p.battles.map((b) => <li><span class="w-li" aria-hidden="true">{b.n}</span><span><strong>{b.name}</strong>: {b.note}</span></li>)}</ol>
+            </dd>
+          </div>
+          <div class="w-result"><dt>Kết quả</dt><dd>{p.outcome}</dd></div>
+        </dl>
+      </article>
+    ))}
+  </div>
+</div>
+
+<style>
+  .w-panel h3 { display: flex; align-items: baseline; gap: 10px; font-family: var(--f-display); font-weight: 800; font-size: var(--t-20); line-height: 1.2; }
+  .w-no { color: var(--lane-vn); }
+  .w-frame { fill: var(--bg); stroke: var(--line); stroke-width: 1.5; }
+  .w-sea { fill: color-mix(in srgb, var(--lane-sea) 12%, var(--bg)); }
+  .w-coast { fill: none; stroke: var(--lane-sea); stroke-width: 1.5; }
+  .w-wave { fill: none; stroke: var(--lane-sea); stroke-width: 1.2; stroke-linecap: round; opacity: .7; }
+  .w-river { fill: none; stroke: color-mix(in srgb, var(--lane-sea) 55%, var(--bg)); stroke-width: 5; stroke-linecap: round; }
+  .w-river--s { stroke-width: 3; }
+  .w-geo { fill: var(--muted); font-size: 14.2px; font-style: italic; }
+  .w-compass path { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .w-compass text { fill: var(--muted); font-size: 14.2px; font-weight: 600; }
+  .w-arr-in, .w-arr-sea { fill: none; stroke: var(--lane-cn); stroke-width: 3.5; stroke-linecap: round; }
+  .w-arr-out { fill: none; stroke: var(--lane-cn); stroke-width: 2.5; stroke-dasharray: 2 6; stroke-linecap: round; }
+  .w-head { fill: var(--lane-cn); }
+  .w-city { fill: var(--ink); }
+  .w-base { fill: var(--bg); stroke: var(--ink); stroke-width: 1.8; }
+  .w-place { fill: var(--ink); font-size: 14.5px; font-weight: 600; }
+  .w-cmd { fill: var(--lane-cn); font-size: 14.5px; font-weight: 600; }
+  .w-sub { fill: var(--muted); font-size: 14.2px; }
+  .w-bt { fill: var(--lane-vn); stroke: var(--bg); stroke-width: 2; }
+  .w-btn { fill: var(--surface); font-family: var(--f-mono); font-size: 14.2px; font-weight: 700; }
+  .w-facts { display: grid; gap: 10px; font-size: var(--t-15); line-height: 1.5; }
+  .w-facts dt { font-size: var(--t-13); font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .w-facts ol { list-style: none; padding: 0; margin: 2px 0 0; display: grid; gap: 6px; }
+  .w-facts li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; align-items: start; }
+  .w-li { width: 22px; height: 22px; border-radius: 50%; background: var(--lane-vn); color: var(--surface); font-family: var(--f-mono); font-size: var(--t-13); font-weight: 700; display: grid; place-items: center; margin-top: 1px; }
+  .w-facts strong { font-weight: 600; }
+  .w-result { border-left: 4px solid var(--lane-vn); padding-left: 10px; }
+  .w-result dd { font-weight: 500; }
+</style>

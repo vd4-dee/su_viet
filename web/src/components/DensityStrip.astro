@@ -1,0 +1,36 @@
+---
+/** Dải mật độ 1200–1400: 5 hàng làn, mỗi sự kiện một chấm. Dùng ở hero và ở bảng "Đi tới năm". */
+import Glyph from './Glyph.astro';
+import { LANE_META, LANE_ORDER, PERIOD } from '../lib/lanes';
+import { loadPeriod } from '../lib/data';
+interface Props { labels?: boolean; marker?: boolean }
+const { labels = false, marker = false } = Astro.props;
+const { events } = loadPeriod();
+const total = PERIOD.to - PERIOD.from;
+const pct = (y: number) => ((Math.min(Math.max(y, PERIOD.from), PERIOD.to) - PERIOD.from) / total) * 100;
+const counts = LANE_ORDER.map((l) => `${LANE_META[l].name} ${events.filter((e) => e.lane === l).length}`).join(', ');
+---
+<div class:list={['strip', { 'strip--labels': labels }]} role="img" aria-label={`Mật độ sự kiện từ ${PERIOD.from} đến ${PERIOD.to} theo năm làn: ${counts} sự kiện.`}>
+  <div class="strip-rows">
+    <span class="strip-reign" style={`left:${pct(PERIOD.dynastyFrom)}%;right:0`}><span>nhà Trần 1225–1400</span></span>
+    {marker && <span class="strip-marker" data-strip-marker></span>}
+    {LANE_ORDER.map((lane) => (
+      <div class="strip-row" data-lane={lane}>
+        <span class="strip-lane"><Glyph lane={lane} />{labels && <span>{LANE_META[lane].short}</span>}</span>
+        <span class="strip-track">
+          {events.filter((e) => e.lane === lane).map((e) => (
+            e.yearEnd - e.yearStart >= 3
+              ? <i class={`strip-bar s${e.significance}`} style={`left:${pct(e.yearStart).toFixed(2)}%;width:${Math.max(pct(e.yearEnd) - pct(e.yearStart), 1).toFixed(2)}%`}></i>
+              : <i class={`strip-dot s${e.significance}`} style={`left:${pct(e.yearStart).toFixed(2)}%`}></i>
+          ))}
+        </span>
+      </div>
+    ))}
+  </div>
+  <div class="strip-axis" aria-hidden="true">
+    <span class="strip-lane"></span>
+    <span class="strip-ticks">
+      {[1200, 1250, 1300, 1350, 1400].map((y) => <span class="yr" style={`left:${pct(y)}%`}>{y}</span>)}
+    </span>
+  </div>
+</div>

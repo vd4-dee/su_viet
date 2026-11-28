@@ -1,0 +1,52 @@
+---
+import Glyph from './Glyph.astro';
+import DensityStrip from './DensityStrip.astro';
+import { loadPeriod } from '../lib/data';
+import { LANE_META, LANE_ORDER } from '../lib/lanes';
+const { overview } = loadPeriod();
+const lanes = LANE_ORDER.map((id) => {
+  const o = overview.lanes.find((l) => l.id === id);
+  return { id, name: o?.name ?? LANE_META[id].name, blurb: o?.blurb ?? '' };
+});
+---
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <h1 id="hero-title">{overview.title}</h1>
+    <p class="hero-tag">{overview.tagline}</p>
+
+    <figure class="hero-fig">
+      <!-- Rồng thời Trần: một nét chữ S duỗi dần thành trục thời gian -->
+      <svg class="dragon" viewBox="0 0 640 64" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <path class="dragon-body" d="M46 30C70 4 96 4 118 28s48 28 70 6 46-18 66 2 40 26 58 12 36-10 52 2 34 12 56 8 60 4 174 4" />
+        <path class="dragon-head" d="M46 30c-5-7-13-10-22-8l-10-5 3 8c-5 2-9 5-13 10 7 0 12 0 17-2M24 22c0-7 4-12 11-14M30 24c2-7 7-11 14-12M9 27c-4 5-5 10-2 15" />
+        <circle class="dragon-eye" cx="27" cy="27.5" r="1.2" fill="currentColor" stroke="none" />
+        <path class="dragon-fins" d="M76 11l-2-6M98 13l3-6M150 47l-2 6M172 44l4 5M224 19l-1-6M244 23l4-5" />
+      </svg>
+      <DensityStrip labels />
+      <figcaption>Mỗi chấm là một sự kiện trong bản thử nghiệm này; chấm to là bước ngoặt, vạch dài là sự kiện kéo dài nhiều năm.</figcaption>
+    </figure>
+
+    <div class="hero-cols">
+      <div>
+        <p class="hero-intro">{overview.intro}</p>
+        <a class="btn" href="#dong-thoi-gian">Mở dòng thời gian</a>
+      </div>
+      {overview.keyNumbers.length > 0 && (
+        <dl class="keynums">
+          {overview.keyNumbers.map((k) => (
+            <div><dt>{k.value}</dt><dd>{k.label}</dd></div>
+          ))}
+        </dl>
+      )}
+    </div>
+
+    <ul class="legend" aria-label="Năm làn trên dòng thời gian">
+      {lanes.map((l) => (
+        <li data-lane={l.id}>
+          <span class="legend-name"><Glyph lane={l.id} />{l.name}</span>
+          {l.blurb && <span class="legend-blurb">{l.blurb}</span>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
