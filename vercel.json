@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "npm install --prefix web",
+  "buildCommand": "npm run build --prefix web",
+  "outputDirectory": "web/dist",
+  "trailingSlash": true
+}
